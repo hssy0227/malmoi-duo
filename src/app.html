@@ -240,7 +240,7 @@ textarea{width:100%;min-height:110px;border-radius:10px;border:1px solid var(--l
 #toast{position:fixed;left:50%;bottom:calc(88px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:9px 14px;border-radius:10px;font-size:13.5px;font-weight:600;z-index:50;opacity:0;pointer-events:none;transition:opacity .2s;max-width:min(92vw,420px);width:max-content;text-align:center;line-height:1.4}
 #toast.on{opacity:1}
 .ib{position:relative}
-.ib .dot{position:absolute;top:8px;right:8px;width:8px;height:8px;border-radius:50%;background:var(--am);box-shadow:0 0 0 2px var(--bg)}
+.ib .dot{position:absolute;top:7px;right:7px;width:7px;height:7px;border-radius:50%;background:#e5372b;box-shadow:0 0 0 2px var(--bg)}
 .pop{position:fixed;z-index:45;top:calc(env(safe-area-inset-top) + 62px);right:max(8px,env(safe-area-inset-right));width:min(780px,calc(100vw - 16px));max-height:calc(100dvh - env(safe-area-inset-top) - 62px - 76px - env(safe-area-inset-bottom));overflow:auto;overscroll-behavior:contain;background:var(--sf);border:1px solid var(--ln);border-radius:14px;padding:12px 14px 14px;box-shadow:0 18px 40px -12px rgba(0,0,0,.55)}
 .pop[hidden]{display:none}
 .pop .hd{display:flex;align-items:center;gap:8px;margin-bottom:6px}
@@ -1956,10 +1956,10 @@ Object.assign(ACT,NT_ACT);
 if(NT_OK)navigator.serviceWorker.ready.then(()=>ntRefresh());
 
 window.__malmoi={QS:()=>QS};  /* 테스트용 */
-function toggleHelp(force){const h=$("#help"),open=force!==undefined?force:h.hidden;h.hidden=!open;$("#helpBtn").setAttribute("aria-expanded",String(open));if(open&&!S.seenHelp){S.seenHelp=1;save();const d=$("#helpBtn .dot");if(d)d.remove()}}
+function toggleHelp(force){const h=$("#help"),open=force!==undefined?force:h.hidden;h.hidden=!open;$("#helpBtn").setAttribute("aria-expanded",String(open));if(open&&(!S.seenHelp||S.seenRel!==APPV)){S.seenHelp=1;S.seenRel=APPV;save();const d=$("#helpBtn .dot");if(d)d.remove()}}
 document.addEventListener("pointerdown",e=>{const h=$("#help");if(!h.hidden&&!e.target.closest("#help,#helpBtn"))toggleHelp(false)});
 document.addEventListener("keydown",e=>{if(e.key==="Escape"){toggleHelp(false);closeSheet()}});
-if(!S.seenHelp)$("#helpBtn").insertAdjacentHTML("beforeend",'<i class="dot"></i>');
+if(!S.seenHelp||S.seenRel!==APPV)$("#helpBtn").insertAdjacentHTML("beforeend",'<i class="dot"></i>');
 document.addEventListener("click",e=>{const b=e.target.closest("[data-act]");if(!b||b.disabled)return;const f=ACT[b.dataset.act];if(f){e.preventDefault();f(b,e)}});
 document.addEventListener("change",e=>{const el=e.target.closest("[data-ch]");if(!el)return;const k=el.dataset.ch;
   if(k==="voice")S.set.voice[el.dataset.l]=el.value;

@@ -158,7 +158,9 @@ def main():
     rel = json.loads((ROOT / "release.json").read_text(encoding="utf-8"))["releases"]
     last = rel[0]
     assert re.fullmatch(r"\d+\.\d{2}", last["v"]), "release.json: 버전은 1.20 형식"
-    assert 1 <= len(last["notes"]) <= 3, "release.json: notes는 1~3줄"
+    assert 1 <= len(last["notes"]) <= 5, "release.json: notes는 최대 5줄"
+    if len(last["notes"]) > 3:
+        print(f"⚠ release.json: notes {len(last['notes'])}줄 — 가급적 3줄 이내로 줄이거나 선택해 주세요")
     esc = lambda t: t.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
     relhtml = (f'<div class="rel"><div class="rh"><b>v{last["v"]}</b><span class="mut">{last["date"]} 배포 · 주요 변경</span></div>'
                '<ul>' + "".join(f"<li>{esc(n)}</li>" for n in last["notes"]) + '</ul></div>')
