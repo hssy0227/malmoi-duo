@@ -1,0 +1,80 @@
+# 베트남어 OPIc 대비 — 주제별 핵심 단어·짧은 표현 (직접 작성, 북부 표준). 형식: w레벨|한국어|베트남어|단어=뜻|메모
+@home
+w2|아파트|căn hộ|căn hộ=아파트|OPIc 집 묘사 단골
+w2|거실|phòng khách|phòng khách=거실|
+w2|침실|phòng ngủ|phòng ngủ=침실|
+w2|부엌|nhà bếp|nhà bếp=부엌|
+w2|창문|cửa sổ|cửa sổ=창문|
+w3|동네|khu phố|khu phố=동네|
+w3|이웃|hàng xóm|hàng xóm=이웃|
+w3|아늑한|ấm cúng|ấm cúng=아늑한|
+w3|넓은|rộng rãi|rộng rãi=넓은|
+w3|조용한|yên tĩnh|yên tĩnh=조용한|
+w3|편리한|tiện lợi|tiện lợi=편리한|
+@hobby
+w2|영화|phim|phim=영화|
+w2|음악|âm nhạc|âm nhạc=음악|
+w3|요리하다|nấu ăn|nấu ăn=요리하다|
+w3|등산하다|leo núi|leo núi=등산하다|
+w3|조깅하다|chạy bộ|chạy bộ=조깅하다|
+w3|산책하다|đi dạo|đi dạo=산책하다|
+w3|수영하다|bơi|bơi=수영하다|
+w3|독서|đọc sách|đọc sách=독서|
+w3|공원|công viên|công viên=공원|
+w3|취미|sở thích|sở thích=취미|
+w4|기분 전환|thay đổi tâm trạng|thay đổi tâm trạng=기분 전환|
+w4|스트레스를 풀다|giải tỏa căng thẳng|giải tỏa căng thẳng=스트레스를 풀다|
+w4|여가 시간|thời gian rảnh|thời gian rảnh=여가 시간|
+@travel
+w3|여행|du lịch|du lịch=여행|
+w3|휴가|kỳ nghỉ|kỳ nghỉ=휴가|
+w3|해변|bãi biển|bãi biển=해변|
+w3|숙소|chỗ ở|chỗ ở=숙소|
+w3|호텔|khách sạn|khách sạn=호텔|
+w3|공항|sân bay|sân bay=공항|
+w3|비행기 표|vé máy bay|vé máy bay=비행기 표|
+w4|여권|hộ chiếu|hộ chiếu=여권|
+w4|기념품|quà lưu niệm|quà lưu niệm=기념품|
+w4|관광 명소|điểm tham quan|điểm tham quan=관광 명소|
+w4|출장|công tác|công tác=출장|
+@shop
+w2|가격|giá cả|giá cả=가격|
+w3|할인|giảm giá|giảm giá=할인|
+w3|배송|giao hàng|giao hàng=배송|
+w3|후기|đánh giá|đánh giá=후기|
+w4|환불|hoàn tiền|hoàn tiền=환불|
+w4|교환|đổi hàng|đổi hàng=교환|
+w4|영수증|hóa đơn|hóa đơn=영수증|
+@health
+w3|건강|sức khỏe|sức khỏe=건강|
+w3|병원|bệnh viện|bệnh viện=병원|
+w3|감기|cảm cúm|cảm cúm=감기|
+w3|운동하다|tập thể dục|tập thể dục=운동하다|
+w4|두통|đau đầu|đau đầu=두통|
+w4|처방전|đơn thuốc|đơn thuốc=처방전|
+@tech
+w3|스마트폰|điện thoại thông minh|điện thoại thông minh=스마트폰|
+w3|인터넷|internet|internet=인터넷|
+w3|노트북|máy tính xách tay|máy tính xách tay=노트북|
+w4|앱·응용 프로그램|ứng dụng|ứng dụng=앱|
+w4|검색하다|tìm kiếm|tìm kiếm=검색하다|
+w4|인터넷 뱅킹|ngân hàng trực tuyến|ngân hàng trực tuyến=인터넷 뱅킹|
+@time
+w3|예전에|trước đây|trước đây=예전에|비교·변화 문항 필수어
+w3|요즘|dạo này|dạo này=요즘|
+w3|그때|hồi đó|hồi đó=그때|
+w3|처음|lần đầu tiên|lần đầu tiên=처음|
+w3|가장 최근|gần đây nhất|gần đây nhất=가장 최근|
+w4|기억에 남는|đáng nhớ|đáng nhớ=기억에 남는|
+w4|경험|trải nghiệm|trải nghiệm=경험|
+w4|적응하다|thích nghi|thích nghi=적응하다|
+w4|변화|thay đổi|thay đổi=변화|
+w4|습관|thói quen|thói quen=습관|
+@opinion
+w4|장점|ưu điểm|ưu điểm=장점|의견 문항: 장점 vs 단점
+w4|단점|nhược điểm|nhược điểm=단점|
+w4|중요하다|quan trọng|quan trọng=중요하다|
+w4|도움이 되다|giúp ích|giúp ích=도움이 되다|
+w4|영향을 주다|ảnh hưởng|ảnh hưởng=영향|
+w5|오히려|ngược lại|ngược lại=오히려·반대로|
+w5|결과적으로|kết quả là|kết quả là=결과적으로|

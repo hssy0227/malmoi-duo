@@ -1,0 +1,48 @@
+# 영어 단어 — 토익 빈출 비즈니스 어휘 (직접 정리. 형식: 레벨|뜻|단어||품사)
+@work
+w4|환불하다 · 환불|reimburse||동사
+w4|갱신하다 · 연장하다|renew||동사
+w4|제안하다 · 입찰하다|propose||동사
+w4|지원자|applicant||명사
+w4|공석 · 빈방|vacancy||명사
+w4|일정 · 시간표|itinerary||명사
+w4|송장 · 청구서|invoice||명사
+w4|영수증|receipt||명사
+w4|보증 · 보증서|warranty||명사
+w4|재고|inventory||명사
+w4|사본 · 복사본|duplicate||명사
+w5|참석 · 출석|attendance||명사
+w5|연기하다 · 미루다|postpone||동사
+w5|취소하다 · 철회하다|cancel||동사
+w5|확정하다 · 마무리하다|finalize||동사
+w5|감독하다|oversee||동사
+w5|실행하다 · 이행하다|implement||동사
+w5|추가의 · 부가의|additional||형용사
+w5|필수의 · 의무적인|mandatory||형용사
+w5|임시의 · 일시적인|temporary||형용사
+w5|유효한 · 효과적인|valid||형용사
+w5|공급업체 · 공급자|vendor||명사
+w5|납품업자 · 공급 업자|supplier||명사
+w5|하도급 업체|subcontractor||명사
+w5|사업 계획서 · 제안서|proposal||명사
+w5|예산 · 예산을 세우다|budget||명사
+w5|보도 자료 · 언론 보도|press release||명사
+w5|우선순위|priority||명사
+w5|인상 · 증가 · 올리다|raise||명사
+w5|승진|promotion||명사
+w5|퇴직 · 은퇴|retirement||명사
+w5|신입 사원|new hire||명사
+w5|연수 · 교육|orientation||명사
+w5|동료 · 동업자|colleague||명사
+w5|출장 · 여행 일정|business trip||명사
+w5|탑승 · 승선|boarding||명사
+w5|환승 · 갈아타다|transfer||동사
+w5|예약 · 보류|reservation||명사
+w5|수하물|baggage||명사
+w5|수리 · 보수|repair||명사
+w5|정기 점검 · 유지 보수|maintenance||명사
+w5|이전하다 · 재배치하다|relocate||동사
+w5|합병 · 통합|merger||명사
+w5|수익 · 이익|profit||명사
+w5|수익 · 소득|revenue||명사
+w5|성과 · 실적|performance||명사

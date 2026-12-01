@@ -1,0 +1,89 @@
+# 베트남어 OPIc 대비 — 자주 나오는 질문 유형별 모범 답변 문장 (직접 작성, 북부 표준). 문장 단위로 외워 붙여 쓰는 용도
+# OPIc 질문 흐름: 자기소개 → 묘사 → 습관·루틴 → 비교 → 과거 경험(특별한·처음·최근) → 롤플레이 → 돌발. 등급: IM=문장 나열, IH=문단, AL=전 문항 일관된 시제·구성
+@greet
+# ── 자기소개 (1번 문항: 이름→사는 곳→직업·가족→취미 순서) ──
+3|안녕하세요, 저는 김민수이고 서울에 살고 있어요.|Xin chào, tôi tên là Kim Min-su và tôi sống ở Seoul.|tên là=이름이 ~이다; sống ở=~에 살다|OPIc 자기소개: 이름→사는 곳→직업 순서로 짧고 또박또박
+3|저는 회사에서 일하는 직장인이에요.|Tôi là nhân viên văn phòng đang làm việc tại một công ty.|nhân viên văn phòng=사무직 직원; làm việc tại=~에서 일하다|
+3|올해 서른다섯 살이고 결혼했어요.|Năm nay tôi ba mươi lăm tuổi và đã kết hôn.|năm nay=올해; kết hôn=결혼하다|
+3|부모님, 아내와 함께 살고 있어요.|Tôi sống cùng bố mẹ và vợ.|sống cùng=함께 살다|가족 구성은 한 문장으로
+3|제 취미는 영화 보기와 여행이에요.|Sở thích của tôi là xem phim và đi du lịch.|sở thích=취미|
+4|베트남어를 배우는 이유는 출장으로 베트남에 자주 가기 때문이에요.|Lý do tôi học tiếng Việt là vì tôi thường đi công tác ở Việt Nam.|lý do=이유; đi công tác=출장 가다|
+4|아직 서툴지만 열심히 노력하고 있어요.|Tuy tôi còn chưa giỏi nhưng tôi đang cố gắng hết sức.|tuy ... nhưng=비록 ~지만; cố gắng=노력하다|
+4|오늘 이야기할 기회를 얻어서 정말 기뻐요.|Tôi rất vui vì hôm nay có cơ hội được nói chuyện.|cơ hội=기회|
+@home
+# ── 집·동네 묘사 (묘사형: 위치→구조→좋은 점→자주 하는 활동) ──
+3|저는 서울의 작은 아파트에 살고 있어요.|Tôi sống trong một căn hộ nhỏ ở Seoul.|căn hộ=아파트|묘사형 첫 문장: 어디에 어떤 집
+3|거실은 넓지 않지만 아주 아늑해요.|Phòng khách không rộng lắm nhưng rất ấm cúng.|phòng khách=거실; ấm cúng=아늑하다|
+3|저는 거실에서 가장 많은 시간을 보내요.|Tôi dành nhiều thời gian nhất ở phòng khách.|dành thời gian=시간을 보내다|
+3|집 안에는 소파와 텔레비전이 있어요.|Trong nhà có ghế sô-pha và ti vi.|ghế sô-pha=소파; ti vi=텔레비전|
+4|창문으로 햇빛이 잘 들어와서 이 집이 마음에 들어요.|Tôi thích căn hộ này vì ánh nắng chiếu vào qua cửa sổ rất đẹp.|ánh nắng=햇빛; cửa sổ=창문|
+4|집 근처에 지하철역과 마트가 있어서 생활하기 편해요.|Gần nhà có ga tàu điện ngầm và siêu thị nên sinh hoạt rất tiện.|tàu điện ngầm=지하철; siêu thị=마트|
+4|우리 동네는 조용하고 공원이 가까워서 산책하기 좋아요.|Khu phố của tôi yên tĩnh và gần công viên nên rất thích hợp để đi dạo.|khu phố=동네; đi dạo=산책하다|
+5|굳이 불편한 점을 꼽자면 주차 공간이 부족하다는 거예요.|Nếu phải nói điểm bất tiện thì đó là chỗ đỗ xe không đủ.|bất tiện=불편; chỗ đỗ xe=주차 공간|좋은 점만 말하지 말고 단점 하나로 균형
+@daily
+# ── 습관·루틴 (평일/주말 순서를 시간 표현으로 연결) ──
+3|평일에는 보통 아침 일곱 시에 일어나요.|Ngày thường tôi thường dậy lúc bảy giờ sáng.|ngày thường=평일; dậy=일어나다|루틴: 시간→행동 순서로
+3|출근하기 전에 커피를 한 잔 마셔요.|Trước khi đi làm, tôi uống một cốc cà phê.|trước khi=~하기 전에; đi làm=출근하다|
+3|지하철로 삼십 분 걸려서 회사에 도착해요.|Tôi đi tàu điện ngầm mất ba mươi phút để đến công ty.|mất=(시간이) 걸리다|
+3|퇴근하고 나서 운동을 하거나 저녁을 먹어요.|Sau khi tan làm, tôi tập thể dục hoặc ăn tối.|tan làm=퇴근하다; hoặc=또는|
+3|주말에는 보통 집에서 쉬거나 친구를 만나요.|Cuối tuần tôi thường nghỉ ngơi ở nhà hoặc gặp bạn bè.|nghỉ ngơi=쉬다|
+4|특별한 일이 없으면 영화를 한 편 보고 잠들어요.|Nếu không có việc gì đặc biệt, tôi xem một bộ phim rồi đi ngủ.|đặc biệt=특별한; bộ phim=영화|
+4|저는 일주일에 두세 번 운동해요.|Mỗi tuần tôi tập thể dục hai đến ba lần.|mỗi tuần=매주|빈도 표현: mỗi ngày/tuần/tháng, thỉnh thoảng
+4|주로 퇴근 후에 동네 공원에서 조깅을 해요.|Tôi thường chạy bộ ở công viên gần nhà sau giờ làm.|chạy bộ=조깅하다|
+4|운동을 하면 몸이 가벼워지고 잠도 잘 와요.|Tập thể dục giúp người nhẹ nhõm và ngủ ngon hơn.|nhẹ nhõm=가뿐하다|
+@hobby
+# ── 취미·여가 (좋아하는 이유 + 구체적 예) ──
+3|저는 영화 보는 것을 아주 좋아해요.|Tôi rất thích xem phim.|thích=좋아하다|
+3|주로 주말 밤에 집에서 영화를 봐요.|Tôi thường xem phim ở nhà vào tối cuối tuần.|tối cuối tuần=주말 밤|
+4|특히 액션 영화와 코미디 영화를 즐겨 봐요.|Tôi đặc biệt thích xem phim hành động và phim hài.|phim hành động=액션 영화; phim hài=코미디 영화|
+4|영화를 보면 스트레스가 풀리고 기분이 좋아져요.|Xem phim giúp tôi giải tỏa căng thẳng và thấy vui hơn.|giải tỏa=풀다; căng thẳng=스트레스|
+4|좋아하는 배우가 나오는 영화는 개봉하자마자 보러 가요.|Phim nào có diễn viên tôi thích là tôi đi xem ngay khi phim ra rạp.|diễn viên=배우; ra rạp=개봉하다|
+4|요즘에는 주로 스트리밍으로 보지만 가끔은 극장에도 가요.|Dạo này tôi thường xem trên ứng dụng trực tuyến, nhưng thỉnh thoảng vẫn đi rạp.|dạo này=요즘; thỉnh thoảng=가끔|
+3|저는 음악 듣는 것을 즐겨서 출퇴근길에 항상 이어폰을 껴요.|Tôi thích nghe nhạc nên lúc đi làm lúc nào cũng đeo tai nghe.|nghe nhạc=음악을 듣다; tai nghe=이어폰|
+4|여가 시간에는 요리를 하면서 기분 전환을 해요.|Lúc rảnh, tôi nấu ăn để thay đổi tâm trạng.|lúc rảnh=한가할 때; tâm trạng=기분|
+@shop
+# ── 쇼핑·소비 ──
+3|저는 주로 온라인으로 물건을 사요.|Tôi thường mua đồ trên mạng.|mua đồ=물건을 사다|
+4|사기 전에 항상 후기를 꼼꼼히 읽어 봐요.|Trước khi mua tôi luôn đọc kỹ đánh giá.|đánh giá=후기; kỹ=꼼꼼히|
+4|가격이 비슷하면 배송이 빠른 곳을 골라요.|Nếu giá cả tương đương, tôi chọn nơi giao hàng nhanh.|tương đương=비슷한; giao hàng=배송|
+4|세일 기간에 미리 필요한 물건을 사 두는 편이에요.|Tôi thường mua sẵn những thứ cần thiết vào dịp giảm giá.|mua sẵn=미리 사 두다; giảm giá=세일|
+@travel
+# ── 여행·휴가 ──
+3|저는 휴가 때 주로 가족과 국내 여행을 가요.|Kỳ nghỉ tôi thường đi du lịch trong nước cùng gia đình.|kỳ nghỉ=휴가; trong nước=국내|
+4|바다가 있는 곳에서 쉬는 것을 가장 좋아해요.|Tôi thích nghỉ ngơi ở những nơi có biển nhất.|biển=바다|
+4|여행을 가기 전에 항상 숙소와 맛집을 미리 찾아 둬요.|Trước khi đi du lịch, tôi luôn tìm trước chỗ ở và quán ăn ngon.|chỗ ở=숙소; quán ăn=식당|
+@time
+# ── 과거 경험 서술 (시간 표지 + 사건 순서 + 감정·교훈. IH~AL의 핵심) ──
+3|작년 여름에 가족과 함께 다낭에 갔어요.|Mùa hè năm ngoái tôi đã đi Đà Nẵng cùng gia đình.|năm ngoái=작년; đã=과거 표지|과거 서술의 시작: 언제·어디서·누구와
+3|그곳에서 정말 즐거운 시간을 보냈어요.|Ở đó tôi đã có khoảng thời gian rất vui.|khoảng thời gian=시간|
+3|첫날에는 해변에서 수영을 했어요.|Ngày đầu tiên tôi bơi ở bãi biển.|bãi biển=해변; bơi=수영하다|
+4|그런데 갑자기 비가 와서 계획을 바꿔야 했어요.|Nhưng bỗng nhiên trời mưa nên chúng tôi phải thay đổi kế hoạch.|bỗng nhiên=갑자기; thay đổi=바꾸다|돌발·문제 상황을 넣으면 서술이 풍부해짐
+4|다행히 근처 식당에서 맛있는 국수를 먹을 수 있었어요.|May mắn là chúng tôi ăn được món mì rất ngon ở quán gần đó.|may mắn=다행히; quán=식당·가게|
+5|돌이켜 보면 그 여행 덕분에 가족과 더 가까워졌다고 느껴요.|Nhìn lại, nhờ chuyến đi đó tôi cảm thấy gia đình gần gũi hơn.|nhìn lại=돌이켜 보다; gần gũi=가까운|마무리: 느낀 점·교훈
+5|그 경험은 지금도 제 기억 속에 또렷이 남아 있어요.|Trải nghiệm đó vẫn còn in đậm trong ký ức của tôi.|trải nghiệm=경험; ký ức=기억|
+4|처음 베트남에 갔을 때는 말이 안 통해서 많이 당황했어요.|Lần đầu tiên đến Việt Nam, vì không nói được tiếng nên tôi rất bối rối.|lần đầu tiên=처음; bối rối=당황하다|'처음 ~했을 때' 문항 대비
+4|하지만 현지 사람들이 친절하게 도와줘서 금방 적응했어요.|Nhưng người dân địa phương đã nhiệt tình giúp đỡ nên tôi nhanh chóng thích nghi.|nhiệt tình=친절하게; thích nghi=적응하다|
+4|가장 최근에 외식을 한 것은 지난 주말이었어요.|Lần gần đây nhất tôi ăn ngoài là vào cuối tuần trước.|lần gần đây nhất=가장 최근; ăn ngoài=외식하다|'가장 최근 ~' 문항
+@opinion
+# ── 비교·변화 (예전 vs 지금) ──
+4|예전에는 외식을 자주 했지만 요즘은 집에서 요리하는 편이에요.|Trước đây tôi hay ăn ngoài, nhưng dạo này tôi thường nấu ăn ở nhà.|trước đây=예전에; hay=자주|비교 문항: 과거(trước đây) ↔ 현재(bây giờ·dạo này)
+4|십 년 전과 비교하면 스마트폰을 쓰는 시간이 훨씬 늘었어요.|So với mười năm trước, thời gian dùng điện thoại thông minh đã tăng lên nhiều.|so với=~와 비교해; tăng lên=늘다|
+5|가장 큰 변화는 예전보다 건강에 더 신경 쓰게 되었다는 점이에요.|Thay đổi lớn nhất là tôi quan tâm đến sức khỏe hơn trước.|thay đổi=변화; quan tâm=신경 쓰다|
+5|그때와 지금을 비교해 보면 일하는 방식이 많이 달라졌어요.|Nếu so sánh khi đó với bây giờ, cách làm việc đã khác đi nhiều.|so sánh=비교하다; cách=방식|
+4|저는 도시 생활이 시골보다 편리하다고 생각해요.|Tôi nghĩ cuộc sống ở thành phố tiện lợi hơn ở nông thôn.|tiện lợi=편리한; nông thôn=시골|
+4|한편으로는 편하지만 다른 한편으로는 물가가 비싸요.|Một mặt thì tiện, nhưng mặt khác lại đắt đỏ.|một mặt=한편으로는; đắt đỏ=비싸다|
+5|제 생각에는 직접 만나서 대화하는 것이 가장 중요해요.|Theo tôi, gặp mặt trực tiếp để trò chuyện là quan trọng nhất.|theo tôi=제 생각에는; trực tiếp=직접|
+@tech
+# ── 기술·인터넷 (자주 나오는 주제) ──
+3|저는 하루에 두세 시간 스마트폰을 사용해요.|Mỗi ngày tôi dùng điện thoại thông minh hai đến ba tiếng.|điện thoại thông minh=스마트폰|
+4|메신저로 가족과 친구에게 자주 연락해요.|Tôi thường liên lạc với gia đình và bạn bè qua ứng dụng nhắn tin.|liên lạc=연락하다; nhắn tin=메시지를 보내다|
+4|인터넷 덕분에 정보를 빨리 찾을 수 있지만 눈이 쉽게 피로해져요.|Nhờ có internet mà tôi tìm thông tin nhanh, nhưng mắt dễ bị mỏi.|nhờ có=~ 덕분에; mỏi=피로하다|장점+단점 균형
+@health
+# ── 건강 ──
+4|감기에 걸려서 이틀 동안 병원에 다녔어요.|Tôi bị cảm nên đã đi bệnh viện hai ngày liền.|bị cảm=감기에 걸리다; bệnh viện=병원|
+4|건강을 지키려고 매일 물을 많이 마시고 일찍 자려고 해요.|Để giữ gìn sức khỏe, tôi cố gắng uống nhiều nước và đi ngủ sớm mỗi ngày.|giữ gìn=지키다; sức khỏe=건강|
+@food
+# ── 음식·요리 ──
+3|저는 매운 음식을 좋아해서 쌀국수에 고추를 많이 넣어요.|Tôi thích đồ ăn cay nên cho nhiều ớt vào phở.|cay=맵다; ớt=고추|
+4|요리를 할 때는 먼저 재료를 다듬고 그다음에 볶아요.|Khi nấu ăn, trước tiên tôi sơ chế nguyên liệu rồi sau đó xào.|sơ chế=손질하다; xào=볶다|요리 절차 서술: trước tiên → sau đó → cuối cùng
+4|마지막으로 간을 보고 소금이나 후추를 더해요.|Cuối cùng, tôi nếm thử rồi thêm muối hoặc tiêu.|nếm thử=간을 보다; muối=소금|

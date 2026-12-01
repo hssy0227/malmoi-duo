@@ -6,13 +6,13 @@
 
 | 항목 | 베트남어 | 영어 |
 |---|---:|---:|
-| 문장 | 4,755 | 7,413 |
-| 풀이 단어(고유) | 4,759 | 6,563 |
+| 문장 | 4,869 | 7,533 |
+| 풀이 단어(고유) | 4,817 | 6,606 |
 | Lv1 · CEFR A1 (기초) | 153 | 196 |
 | Lv2 · CEFR A2 (초급) | 330 | 383 |
-| Lv3 · CEFR B1 (중급) | 1,497 | 1,393 |
-| Lv4 · CEFR B2 (중상급) | 2,252 | 3,109 |
-| Lv5 · CEFR C1 (고급) | 523 | 2,332 |
+| Lv3 · CEFR B1 (중급) | 1,535 | 1,412 |
+| Lv4 · CEFR B2 (중상급) | 2,314 | 3,161 |
+| Lv5 · CEFR C1 (고급) | 537 | 2,381 |
 
 ## 2. 중복
 
@@ -52,9 +52,9 @@
 
 단어·숙어는 `w4|뜻|표현|...`처럼 레벨 앞에 w를 붙여 등록합니다. 문장 목록에는 완결된 문장만 둡니다.
 
-**[vi] 문장 목록에 있는 단어 수준 항목: 0건** · 직접 등록한 단어·숙어 86개
+**[vi] 문장 목록에 있는 단어 수준 항목: 0건** · 직접 등록한 단어·숙어 157개
 
-**[en] 문장 목록에 있는 단어 수준 항목: 0건** · 직접 등록한 단어·숙어 2838개
+**[en] 문장 목록에 있는 단어 수준 항목: 0건** · 직접 등록한 단어·숙어 2910개
 
 ## 3. 풀이·표기
 
@@ -128,46 +128,46 @@
 
 | 상황 | 베트남어 | 영어 | 메모 |
 |---|---:|---:|---|
-| 인사·스몰토크 | 192 | 200 |  |
-| 일상·가족 | 597 | 375 |  |
-| 집·날씨 | 225 | 159 |  |
-| 음식·요리 | 252 | 142 |  |
-| 쇼핑·돈 | 275 | 221 |  |
-| 여행·교통 | 435 | 244 |  |
-| 시간·약속 | 192 | 136 |  |
-| 건강·문제해결 | 224 | 243 |  |
-| 취미·문화 | 274 | 158 |  |
+| 인사·스몰토크 | 228 | 200 |  |
+| 일상·가족 | 606 | 375 |  |
+| 집·날씨 | 233 | 159 |  |
+| 음식·요리 | 255 | 142 |  |
+| 쇼핑·돈 | 279 | 221 |  |
+| 여행·교통 | 438 | 244 |  |
+| 시간·약속 | 202 | 136 |  |
+| 건강·문제해결 | 226 | 243 |  |
+| 취미·문화 | 282 | 158 |  |
 | 영화·책 | 294 | 107 |  |
-| 의견·경험 | 170 | 290 |  |
-| 배움·시험 | 145 | 1978 |  |
-| 업무·경영 | 623 | 1215 |  |
+| 의견·경험 | 177 | 290 |  |
+| 배움·시험 | 152 | 2033 |  |
+| 업무·경영 | 637 | 1280 |  |
 | 경제·금융·에너지 | 289 | 667 |  |
 | 사회·정치·외교 | 257 | 802 |  |
-| IT·AI | 216 | 332 |  |
+| IT·AI | 219 | 332 |  |
 | 명언·속담 | 95 | 144 |  |
 
 ## 5. 기준 어휘 목록 대비 누락
 
-**NGSL 1.01 (일반 영어 핵심 2,801): 포함 90.0% · 누락 279개**
+**NGSL 1.01 (일반 영어 핵심 2,801): 포함 90.3% · 누락 273개**
 - 순위 501~1000: 4개 — television, male, possibility, yeah
-- 순위 1001~2000: 54개 — aware, administration, sex, appeal, slightly, presence, apparently, possibly, tape, murder, anybody, basically, mainly, tear, proper, afford, abuse, principal, session, association, sexual, musical, native, specifically, fat, surely, bore, latter, properly, ill, via, legislation, county, reward, permanent, urge, producer, accompany, liberal, disk, aircraft, maximum, motion, breast, accommodation, brown, occupy, journalist, advertisement, aside, secondly, prospect, plot, primarily
-- 순위 2001~2801: 221개 — typically, assistance, respectively, variation, tooth, representation, undertake, wire, gay, publication, unknown, inch, owe, contemporary, assure, numerous, virtually, isolate, wet, secondary, recruit, inspire, sink, stare, anymore, justify, underlie, incorporate, obligation, sir, pub, perception, naturally, constantly, boundary, withdraw, steel, designer, album, loose, tank, brilliant, adviser, stem, reverse, mode, awful, pose, nowadays, alcohol, van, web, log, independence, pink, strip, impress, vice, radical, similarly, subsequent, infection, dirty, resort, bloody, bend, alarm, newly, parallel, sponsor, boot, button, occasionally, bath, tap, lip, involvement, pleasant, tube, spin …
+- 순위 1001~2000: 51개 — aware, administration, sex, appeal, slightly, presence, apparently, possibly, tape, murder, anybody, basically, tear, proper, afford, abuse, principal, association, sexual, musical, native, specifically, fat, surely, bore, properly, ill, via, legislation, county, reward, permanent, urge, producer, accompany, liberal, disk, aircraft, maximum, motion, breast, accommodation, brown, occupy, journalist, advertisement, aside, secondly, prospect, plot, primarily
+- 순위 2001~2801: 218개 — typically, assistance, respectively, variation, tooth, representation, undertake, wire, gay, publication, unknown, inch, owe, contemporary, assure, numerous, virtually, isolate, wet, secondary, recruit, inspire, sink, stare, anymore, justify, underlie, incorporate, obligation, sir, pub, perception, naturally, constantly, boundary, withdraw, steel, designer, album, loose, tank, brilliant, adviser, stem, reverse, mode, awful, pose, nowadays, alcohol, van, web, log, independence, pink, strip, impress, vice, radical, similarly, subsequent, infection, dirty, resort, bloody, bend, alarm, newly, parallel, sponsor, boot, button, occasionally, bath, tap, lip, involvement, pleasant, tube, spin …
 
-**TSL 1.1 (토익): 포함 62.7% · 누락 470개**
-- 순위 1~500: 101개 — mister, e-book, logical, résumé, caller, preview, oval, occupation, cellphone, merchandise, dentist, tactic, replacement, underline, airplane, café, comprehension, mini, closet, unreal, distractor, provider, recipient, indoor, dial, skim, briefcase, advisor, announcer, contractor, weekday, waitress, cleaner, commonly, trainer, midnight, automobile, incomplete, dental, patron, salad, salesperson, omit, spite, sculpture, ice cream, illogical, textbook, cabin, conductor, inspector, taker, sightsee, soup, lane, poster, housekeeper, knowledgeable, organizer, booklet, packet, auto, flyer, interrupt, showroom, administrator, ferry, instruct, overview, accomplishment, desktop, jog, leisure, nap, reinforce, sender, promotional, seeker, unattended, afterward …
-- 순위 501~1000: 232개 — considerably, informal, microscope, newsstand, rack, remodel, tunnel, unlimited, auditorium, icy, irregular, login, mineral, motorcycle, planner, programmer, recruiter, remainder, accessory, dislike, downstairs, pedestrian, sleeve, suburb, takeover, unsure, verbal, absent, businessman, colorful, costume, inappropriate, layout, lunchtime, pharmaceutical, plausible, specialty, unspecified, caution, diner, informative, institute, kit, mentor, nominate, opt, parade, physician, postage, recreational, rehearse, removal, satisfactory, accordingly, balcony, culinary, generic, jazz, massage, maximize, mild, ongoing, periodically, plug, referral, runner, sock, surf, timetable, vase, aboard, advancement, advertiser, alternatively, attorney, authorization, campus, candy, concierge, consistently …
-- 순위 1001~1259: 137개 — microwave, misidentify, pastry, poorly, prestigious, purser, reassure, reunion, revolutionize, seafood, signify, slot, superb, violin, ward, worthwhile, advisable, archive, artistic, athletic, attire, butter, comb, comfortably, cookbook, cushion, extinguisher, integral, interactive, interfere, lightweight, needy, overpay, pamphlet, penalize, prescribe, prominent, relocation, residence, retrieve, rider, salespeople, someday, spectator, stereo, storeroom, subsidize, suspicious, terrific, underground, unpaid, volleyball, wheelchair, wool, wrinkle, anyhow, appetizer, arc, audition, backpack, biography, bound, broom, cheeseburger, chilly, circus, continental, diagnostic, donut, doorman, electronically, euro, getaway, hardworking, impatient, indirect, irrelevant, jeans, journalism, letterhead …
+**TSL 1.1 (토익): 포함 62.9% · 누락 467개**
+- 순위 1~500: 100개 — mister, e-book, logical, résumé, caller, preview, oval, occupation, cellphone, merchandise, dentist, tactic, replacement, underline, airplane, café, comprehension, mini, closet, unreal, distractor, provider, recipient, indoor, dial, skim, briefcase, advisor, announcer, contractor, waitress, cleaner, commonly, trainer, midnight, automobile, incomplete, dental, patron, salad, salesperson, omit, spite, sculpture, ice cream, illogical, textbook, cabin, conductor, inspector, taker, sightsee, soup, lane, poster, housekeeper, knowledgeable, organizer, booklet, packet, auto, flyer, interrupt, showroom, administrator, ferry, instruct, overview, accomplishment, desktop, jog, leisure, nap, reinforce, sender, promotional, seeker, unattended, afterward, caterer …
+- 순위 501~1000: 231개 — informal, microscope, newsstand, rack, remodel, tunnel, unlimited, auditorium, icy, irregular, login, mineral, motorcycle, planner, programmer, recruiter, remainder, accessory, dislike, downstairs, pedestrian, sleeve, suburb, takeover, unsure, verbal, absent, businessman, colorful, costume, inappropriate, layout, lunchtime, pharmaceutical, plausible, specialty, unspecified, caution, diner, informative, institute, kit, mentor, nominate, opt, parade, physician, postage, recreational, rehearse, removal, satisfactory, accordingly, balcony, culinary, generic, jazz, massage, maximize, mild, ongoing, periodically, plug, referral, runner, sock, surf, timetable, vase, aboard, advancement, advertiser, alternatively, attorney, authorization, campus, candy, concierge, consistently, cookie …
+- 순위 1001~1259: 136개 — microwave, misidentify, pastry, poorly, prestigious, purser, reassure, reunion, revolutionize, seafood, signify, slot, superb, violin, ward, worthwhile, advisable, archive, artistic, athletic, attire, butter, comb, comfortably, cookbook, cushion, extinguisher, integral, interactive, interfere, lightweight, needy, overpay, pamphlet, penalize, prescribe, prominent, relocation, residence, retrieve, rider, salespeople, someday, spectator, stereo, storeroom, subsidize, suspicious, terrific, underground, unpaid, volleyball, wheelchair, wool, wrinkle, anyhow, appetizer, arc, audition, backpack, biography, bound, broom, cheeseburger, chilly, circus, continental, diagnostic, donut, doorman, electronically, euro, getaway, hardworking, impatient, indirect, irrelevant, jeans, journalism, letterhead …
 
-**BSL 1.01 (비즈니스): 포함 59.8% · 누락 705개**
-- 순위 1~500: 129개 — mister, sponsorship, e-book, anti, euro, calculation, receivable, sub, annuity, maximize, beta, par, provider, trader, monopoly, stockmarket, ex, issuer, patent, debit, takeover, coefficient, offset, merchandise, bound, taxpayer, scandal, payoff, contractor, marketer, rebel, statute, acceptance, matrix, replacement, telecom, referendum, indirect, sophisticate, businessman, commonly, superior, taxation, multinational, plaintiff, withdrawal, taxable, pledge, modest, convertible, thereby, ledger, linear, ministry, multiply, presidency, rational, violation, spreadsheet, predecessor, sole, chancellor, notably, likelihood, orient, insider, railway, constitutional, privatization, tactic, missile, remedy, accordance, parliamentary, vertical, reinforce, purchaser, node, consultancy, utilize …
-- 순위 501~1000: 207개 — willingness, broadly, prominent, simulation, senator, standardize, opt, sensible, occupation, privately, pharmaceutical, repurchase, nonetheless, overview, treasury, intermediary, reproduce, militant, qualitative, oblige, robust, brokerage, inspector, incremental, subsidize, mathematical, underwrite, agriculture, multiplier, flee, threshold, legitimate, behavioral, documentation, poorly, unemployed, span, bail, incumbent, spokesman, contingency, recipient, subtract, surrender, judicial, administrator, logical, rebuild, litigation, generic, layout, unchanged, queue, bidder, respective, textbook, redemption, meaningful, interface, inevitably, withhold, sterling, thrive, commander, toll, incorporation, termination, invasion, bondholder, computation, advisory, modification, customize, spectrum, tuple, magnitude, gallon, considerably, intervene, repertoire …
-- 순위 1001~1754: 369개 — rocket, debenture, collar, outperform, irrelevant, promotional, petition, attributable, carmaker, discretionary, reconciliation, mutually, subprime, speculative, policeman, resemble, amortize, mill, subjective, mainland, retreat, importantly, backward, overwhelm, unprecedented, rebate, covariance, jointly, removal, bomber, occurrence, spur, packet, omit, prospectus, placement, desktop, telecommunication, infect, socialist, browser, cyclical, cartel, triumph, processor, arguably, ordinate, inflationary, salesperson, tort, positively, unlimited, inflate, mineral, liberalization, buyout, separation, internationally, retrieve, individually, dip, inclusion, copper, justification, outright, stance, wheat, enlargement, lesser, artificial, trait, maximization, afterward, spouse, continually, interference, proportional, petty, rejection, mitigate …
+**BSL 1.01 (비즈니스): 포함 60.1% · 누락 700개**
+- 순위 1~500: 128개 — mister, sponsorship, e-book, anti, euro, calculation, receivable, sub, annuity, maximize, beta, par, provider, trader, monopoly, stockmarket, ex, issuer, patent, debit, takeover, coefficient, offset, merchandise, bound, taxpayer, scandal, payoff, contractor, marketer, rebel, statute, acceptance, matrix, replacement, telecom, referendum, indirect, sophisticate, businessman, commonly, superior, taxation, multinational, plaintiff, withdrawal, taxable, pledge, modest, convertible, thereby, ledger, linear, ministry, multiply, presidency, rational, violation, spreadsheet, predecessor, sole, chancellor, notably, likelihood, orient, insider, railway, constitutional, privatization, tactic, missile, remedy, accordance, parliamentary, vertical, reinforce, purchaser, node, consultancy, utilize …
+- 순위 501~1000: 204개 — willingness, broadly, prominent, simulation, senator, standardize, opt, sensible, occupation, privately, pharmaceutical, repurchase, nonetheless, overview, treasury, intermediary, reproduce, militant, qualitative, oblige, robust, brokerage, inspector, incremental, subsidize, mathematical, underwrite, agriculture, multiplier, flee, threshold, legitimate, behavioral, documentation, poorly, unemployed, span, bail, incumbent, spokesman, contingency, recipient, subtract, surrender, judicial, administrator, logical, rebuild, litigation, generic, layout, unchanged, queue, bidder, respective, textbook, redemption, meaningful, interface, inevitably, withhold, sterling, thrive, commander, toll, incorporation, termination, invasion, bondholder, computation, advisory, modification, customize, spectrum, tuple, magnitude, gallon, intervene, repertoire, niche …
+- 순위 1001~1754: 368개 — rocket, debenture, collar, outperform, irrelevant, promotional, petition, carmaker, discretionary, reconciliation, mutually, subprime, speculative, policeman, resemble, amortize, mill, subjective, mainland, retreat, importantly, backward, overwhelm, unprecedented, rebate, covariance, jointly, removal, bomber, occurrence, spur, packet, omit, prospectus, placement, desktop, telecommunication, infect, socialist, browser, cyclical, cartel, triumph, processor, arguably, ordinate, inflationary, salesperson, tort, positively, unlimited, inflate, mineral, liberalization, buyout, separation, internationally, retrieve, individually, dip, inclusion, copper, justification, outright, stance, wheat, enlargement, lesser, artificial, trait, maximization, afterward, spouse, continually, interference, proportional, petty, rejection, mitigate, successive …
 
-**베트남어 자막 빈도 상위 3,000 음절: 포함 60.4% · 누락 1,187개**
-- 순위 1~500: 20개 — giết, ngươi, chúa, thằng, i, ko, oh, bắn, t, c, n, quái, yeah, ng, khốn, gã, a, the, m, ư
+**베트남어 자막 빈도 상위 3,000 음절: 포함 60.7% · 누락 1,180개**
+- 순위 1~500: 19개 — giết, ngươi, chúa, thằng, i, ko, oh, bắn, t, c, n, quái, yeah, ng, khốn, gã, the, m, ư
 - 순위 501~1000: 48개 — ổng, you, s, tiệt, okay, l, hey, vời, ngu, đức, tụi, nè, kiếp, uh, thậm, binh, v, đạn, kì, ok, th, hi, john, quỷ, ch, b, thánh, giây, and, cơn, jack, ah, bom, nh, huynh, dĩ, lí, khỉ, frank, não, new, ngừng, diệt, chà, can, xinh, trấn, h
-- 순위 1001~2000: 395개 — tàn, kh, of, úy, dàng, ngàn, hổ, ngục, sam, whoa, me, ám, my, lạy, đệ, o, york, mông, bội, ống, ha, hỏa, well, peter, james, lôi, giam, on, địch, cắp, đâm, wow, that, phu, vớ, michael, thảm, rồng, um, kẹt, ngực, ben, rồ, đế, bả, g, hư, khứ, harry, cóc, câm, cổng, ngọn, bám, thai, mẽ, đụng, mike, jim, hung, claire, tống, ép, charlie, tước, rachel, đc, mồm, don, david, vẩn, joey, đậu, tom, nát, ngang, gan, ross, man, kí, thèm, alex, chôn, liều, đéo, all, đương, đếm, george, what, we, fbi, sỹ, nô, hmm, hoại, huấn, gác, joe, túy …
-- 순위 2001~3000: 724개 — yo, bobby, city, xài, xí, dàn, sờ, chóc, rick, cạo, andy, doug, francis, wilson, dãy, finch, there, hank, ow, lật, độn, dại, hắc, marty, côn, ted, hiển, đệch, đô-la, now, nốt, quấy, hoá, queen, hello, ryan, maria, was, amy, bruce, đãi, dược, if, khoái, radio, đếch, texas, lăn, cừu, xíu, mm, bầy, toà, té, chuộc, viêm, dỗ, katie, cò, jones, they, ơ, tể, good, victor, gordon, bẻ, roy, lạp, simon, xà, here, lincoln, hố, sherlock, annie, eric, wayne, hạm, xưởng, nhấc, tẩy, vặt, edward, carter, trích, jesse, king, cưỡi, sean, vịt, trộn, giùm, tát, tiềm, ối, time, giảng, let, al …
+- 순위 1001~2000: 391개 — tàn, kh, of, úy, dàng, ngàn, hổ, ngục, sam, whoa, me, ám, my, lạy, đệ, o, york, mông, bội, ống, ha, hỏa, well, peter, james, lôi, giam, on, địch, cắp, đâm, wow, that, phu, vớ, michael, thảm, rồng, um, kẹt, ngực, ben, rồ, đế, bả, g, hư, khứ, harry, cóc, câm, cổng, ngọn, bám, thai, mẽ, đụng, mike, jim, hung, claire, tống, ép, charlie, tước, rachel, đc, mồm, don, david, vẩn, joey, đậu, tom, nát, ngang, gan, ross, kí, thèm, alex, chôn, liều, đéo, all, đếm, george, what, we, fbi, sỹ, nô, hmm, hoại, huấn, gác, joe, túy, chớ, oliver …
+- 순위 2001~3000: 722개 — yo, bobby, city, xài, xí, dàn, sờ, chóc, rick, cạo, andy, doug, francis, wilson, dãy, finch, there, hank, ow, lật, độn, dại, hắc, marty, côn, ted, hiển, đệch, đô-la, now, nốt, quấy, hoá, queen, hello, ryan, maria, was, amy, bruce, đãi, dược, if, khoái, radio, đếch, texas, lăn, cừu, xíu, mm, bầy, toà, té, chuộc, viêm, dỗ, katie, cò, jones, they, ơ, tể, good, victor, gordon, bẻ, roy, lạp, simon, xà, here, lincoln, hố, sherlock, annie, eric, wayne, hạm, xưởng, nhấc, tẩy, vặt, edward, carter, trích, jesse, king, cưỡi, sean, vịt, trộn, giùm, tát, tiềm, ối, time, giảng, let, al …
 
 (자막 음절에는 인명·외래어 표기가 섞여 있어 전부가 학습 대상은 아님)
 

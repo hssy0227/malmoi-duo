@@ -1,0 +1,63 @@
+# 토플 확장 — 2026 개편 형식(Listen and Repeat / Take an Interview / Write an Email / Academic Discussion / Build a Sentence)과 아카데믹 강의 표현. 모두 직접 작성
+@study
+# ── Listen and Repeat: 캠퍼스·일상 짧은 문장 (그대로 따라 말하기) ──
+3|도서관은 평일 밤 열 시까지 엽니다.|The library is open until ten o'clock on weekday evenings.|weekday=평일|Listen and Repeat: 3~9초 길이 문장을 한 번 듣고 그대로 따라 말하기
+3|학생증을 제시하시면 할인을 받을 수 있어요.|Students can get a discount if they show their ID cards.|discount=할인|
+3|수강 신청은 다음 주 월요일에 시작됩니다.|Course registration begins next Monday.|registration=등록|
+3|연구실은 건물 동쪽 끝에 있어요.|The laboratory is at the east end of the building.|laboratory=연구실|
+4|과제를 제출하기 전에 철자와 문법을 꼼꼼히 확인하세요.|Please check your spelling and grammar carefully before submitting the assignment.|submit=제출하다|억양·끊어 읽기가 점수에 영향
+4|교수님의 상담 시간은 화요일과 목요일 오후입니다.|The professor's office hours are Tuesday and Thursday afternoons.|office hours=상담 시간|
+4|기숙사 입주는 학기 시작 이틀 전부터 가능합니다.|Moving into the dormitory is possible from two days before the semester begins.|dormitory=기숙사|
+4|세미나는 취소되었으니 공지를 확인해 주세요.|The seminar has been canceled, so please check the announcement.|announcement=공지|
+# ── Take an Interview: 의견·경험·계획을 즉시 답하기 (15~45초) ──
+3|저는 혼자 공부하는 것보다 스터디 그룹을 선호해요.|I prefer studying in a group to studying alone.|prefer A to B=B보다 A를 선호하다|Take an Interview: 준비 시간 없이 바로 답 → 의견 + 이유 + 예
+3|그 이유는 서로 질문하면서 이해가 깊어지기 때문이에요.|The reason is that asking each other questions deepens our understanding.|deepen=깊게 하다|이유 연결: The reason is that ...
+4|예를 들어, 지난 학기에 통계 수업에서 스터디 덕분에 성적이 올랐어요.|For example, last semester my grade in statistics improved thanks to a study group.|thanks to=~ 덕분에|구체적 예시 한 문장이 점수에 중요
+4|하지만 시간 맞추기가 어렵다는 단점은 있어요.|However, one drawback is that it can be hard to match everyone's schedules.|drawback=단점|
+4|전반적으로 장점이 단점보다 크다고 생각해요.|Overall, I think the advantages outweigh the disadvantages.|outweigh=~보다 크다|마무리 문장
+4|저는 주로 온라인 강의로 새로운 기술을 배워요.|I mainly learn new skills through online lectures.|mainly=주로|
+4|제가 가장 기억에 남는 수업은 발표 수업이었어요.|The most memorable class for me was a presentation course.|memorable=기억에 남는|
+4|그 경험 덕분에 사람들 앞에서 말하는 것이 덜 두려워졌어요.|That experience made me less afraid of speaking in front of people.|afraid of=~를 두려워하는|
+5|솔직히 말하면 처음에는 확신이 없었지만, 점차 자신감이 붙었어요.|Honestly, I wasn't confident at first, but I gradually gained confidence.|gradually=점차|
+5|비슷한 상황이 온다면 저는 미리 계획을 세워 두겠어요.|If a similar situation arose, I would make a plan in advance.|arose=생기다(arise의 과거)|가정법 과거로 계획 답변
+5|양쪽 모두 일리가 있지만, 저는 후자에 더 공감해요.|Both sides have a point, but I sympathize more with the latter.|have a point=일리가 있다|
+# ── Write an Email: 요청·문의·사과 (격식 이메일 정형 표현) ──
+3|교수님께, 수업 시간 변경에 대해 문의드리려고 합니다.|Dear Professor Kim, I am writing to ask about the change in class time.|I am writing to=~하려고 씁니다|Write an Email: 목적을 첫 문장에 밝히기
+4|회의에 참석하지 못하게 되어 죄송합니다.|I am sorry that I will not be able to attend the meeting.|be able to=~할 수 있다|
+4|혹시 과제 마감일을 이틀만 연장해 주실 수 있을까요?|Would it be possible to extend the assignment deadline by two days?|extend=연장하다|정중한 요청: Would it be possible to ~?
+4|이 요청이 불편을 끼친다면 양해 부탁드립니다.|I apologize if this request is an inconvenience.|inconvenience=불편|
+4|검토해 주셔서 감사드리며, 회신을 기다리겠습니다.|Thank you for your consideration, and I look forward to your reply.|look forward to=~을 기대하다|마무리 정형
+4|첨부한 파일에 제 이력서가 들어 있습니다.|My résumé is attached to this email.|attach=첨부하다|
+5|말씀하신 문제를 해결하기 위해 두 가지 방안을 제안드립니다.|To resolve the issue you mentioned, I would like to propose two options.|resolve=해결하다|
+5|불편하셨다면 죄송하며, 이를 바로잡도록 조치하겠습니다.|I apologize for the trouble and will take steps to correct it.|take steps=조치하다|
+# ── Academic Discussion: 토론 게시글 (의견 + 근거 + 상대 의견 언급) ──
+4|제 생각에는 대학 수업이 더 실용적이어야 해요.|In my opinion, university courses should be more practical.|practical=실용적인|Write for an Academic Discussion: 입장 → 이유 → 예 → 반론 짚기
+4|Sam이 지적한 것처럼 이론도 중요하지만, 이론만으로는 부족해요.|As Sam pointed out, theory is important, but it is not enough on its own.|point out=지적하다|동료 의견을 인용하며 시작
+4|실무 경험은 취업 준비에도 큰 도움이 됩니다.|Practical experience also greatly helps with preparing for a job.|experience=경험|
+5|저는 Mia의 의견에 부분적으로만 동의합니다.|I only partially agree with Mia's point.|partially=부분적으로|
+5|그 주장은 장기적 효과를 간과하고 있다고 생각해요.|I think that argument overlooks the long-term effects.|overlook=간과하다|
+5|이 문제를 다른 각도에서 보면 새로운 해결책이 보일 수 있어요.|Looking at this issue from a different angle may reveal new solutions.|angle=각도|
+5|결국 중요한 것은 학생들이 배운 것을 실제로 적용할 수 있느냐입니다.|Ultimately, what matters is whether students can apply what they have learned.|apply=적용하다|
+# ── Build a Sentence: 어순·구조 (문장 완성) ──
+4|그녀는 내가 어디에 사는지 물었어요.|She asked me where I live.|where I live=내가 어디 사는지|Build a Sentence: 간접의문문은 평서문 어순
+4|교수님이 언제 오시는지 아세요?|Do you know when the professor will arrive?|when ... will arrive=언제 도착할지|
+5|그가 왜 수업에 늦었는지는 아무도 몰랐어요.|Nobody knew why he was late for class.|nobody=아무도 ~않다|
+5|학생들이 읽어야 할 책이 목록에 나와 있어요.|The books that students should read are listed here.|list=목록에 올리다|관계사 + 수동
+# ── 아카데믹 강의·읽기 담화 표현 (Listen to an Academic Talk / Read an Academic Passage) ──
+4|오늘은 생태계 안에서 에너지가 어떻게 이동하는지 살펴보겠습니다.|Today we'll look at how energy moves through an ecosystem.|ecosystem=생태계|강의 도입
+4|이 현상은 크게 두 가지 요인으로 설명됩니다.|This phenomenon is explained by two main factors.|phenomenon=현상|
+5|다시 말해, 온도가 오르면 반응 속도도 빨라진다는 뜻입니다.|In other words, as temperature rises, the reaction rate also increases.|in other words=다시 말해|환언 표지
+5|그와는 대조적으로 건조한 지역에서는 상황이 달라요.|In contrast, the situation is different in arid regions.|arid=건조한|대조 표지
+5|이 가설은 아직 충분히 검증되지 않았습니다.|This hypothesis has not yet been sufficiently tested.|hypothesis=가설|
+5|연구자들은 그 결과를 다른 환경에서 재현하려고 시도했어요.|The researchers tried to replicate the results in a different environment.|replicate=재현하다|
+5|그 이론은 몇몇 학자에게 비판을 받았습니다.|The theory was criticized by several scholars.|criticize=비판하다|
+5|이 현상의 원인은 아직 논쟁 중입니다.|The cause of this phenomenon is still under debate.|under debate=논쟁 중인|
+5|데이터는 장기적으로 뚜렷한 증가 추세를 보여 줍니다.|The data reveal a clear upward trend over the long term.|trend=추세|
+5|이는 초기 문명이 강 유역에서 발달했다는 사실을 뒷받침합니다.|This supports the idea that early civilizations developed along river valleys.|civilization=문명|
+5|그 결과는 환경 정책에 중요한 시사점을 줍니다.|The findings have important implications for environmental policy.|implication=시사점|
+5|그 종은 서식지 파괴로 멸종 위기에 놓여 있어요.|The species is endangered because of habitat destruction.|endangered=멸종 위기의|
+5|이러한 변화는 점진적으로 일어나며 눈에 띄지 않아요.|These changes occur gradually and are barely noticeable.|gradually=점진적으로|
+5|저자는 두 가지 관점을 비교한 뒤 자신의 견해를 제시합니다.|The author compares two perspectives and then presents her own view.|perspective=관점|
+5|그 현상이 일어나는 메커니즘은 여전히 완전히 밝혀지지 않았습니다.|The mechanism behind the phenomenon has not yet been fully understood.|mechanism=작용 원리|
+5|교수는 학생들에게 가정과 증거를 구분하라고 강조했습니다.|The professor stressed that students should distinguish assumptions from evidence.|distinguish=구분하다|
+5|이 연구는 표본이 작아 일반화하기 어렵습니다.|This study has a small sample, so it is difficult to generalize.|generalize=일반화하다|

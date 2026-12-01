@@ -1,0 +1,28 @@
+# 영어 단어 — 토플 아카데믹 어휘 (직접 정리. 형식: 레벨|뜻|단어||품사)
+@study
+w5|현상|phenomenon||명사
+w5|패러다임 · 틀|paradigm||명사
+w5|추론하다 · 암시하다|infer||동사
+w5|재현하다 · 복제하다|replicate||동사
+w5|표본|sample||명사
+w5|변수|variable||명사
+w5|상관관계|correlation||명사
+w5|인과 관계|causation||명사
+w5|이론적인|theoretical||형용사
+w5|멸종 위기에 처한|endangered||형용사
+w5|서식지|habitat||명사
+w5|생태계|ecosystem||명사
+w5|퇴적 · 침전|sediment||명사
+w5|화석|fossil||명사
+w5|광합성|photosynthesis||명사
+w5|문명|civilization||명사
+w5|혁명 · 혁신적 변화|revolution||명사
+w5|이주 · 이동|migration||명사
+w5|원주민의 · 토착의|indigenous||형용사
+w5|정치 체제|regime||명사
+w5|요약하다|summarize||동사
+w5|뒷받침하다|support||동사
+w5|견해 · 관점|perspective||명사
+w5|합리적인 · 논리적인|rational||형용사
+w5|그럼에도 불구하고|nevertheless||부사
+w5|반면에|whereas||접속사

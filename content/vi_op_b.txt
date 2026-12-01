@@ -1,0 +1,59 @@
+# 베트남어 OPIc 대비 — 질문 알아듣기·롤플레이·연결어·말 막힐 때 구제 표현 (직접 작성, 북부 표준)
+@study
+# ── 질문 패턴 알아듣기 (시험관 질문에서 자주 나오는 표현) ──
+3|당신이 사는 집을 묘사해 주세요.|Hãy mô tả ngôi nhà nơi bạn sống.|mô tả=묘사하다; ngôi nhà=집|묘사 질문: Hãy mô tả ~
+3|보통 주말에 무엇을 하나요?|Bạn thường làm gì vào cuối tuần?|thường=보통; cuối tuần=주말|습관 질문: thường làm gì
+3|가장 기억에 남는 여행에 대해 이야기해 주세요.|Hãy kể về chuyến du lịch đáng nhớ nhất của bạn.|kể về=~에 대해 이야기하다; đáng nhớ=기억에 남는|경험 질문: Hãy kể về ~
+4|어렸을 때와 지금은 어떻게 달라졌나요?|So với hồi nhỏ, bây giờ bạn đã thay đổi như thế nào?|hồi nhỏ=어렸을 때; thay đổi=변하다|비교 질문: So với ~
+4|처음으로 해외에 갔던 때를 이야기해 주세요.|Hãy kể về lần đầu tiên bạn ra nước ngoài.|lần đầu tiên=처음; nước ngoài=해외|
+4|그 일이 어떻게 해결되었는지 설명해 주세요.|Hãy giải thích sự việc đó đã được giải quyết như thế nào.|giải quyết=해결하다; sự việc=일|
+4|이 주제에 대한 당신의 의견은 무엇인가요?|Ý kiến của bạn về chủ đề này là gì?|ý kiến=의견; chủ đề=주제|
+@work
+# ── 롤플레이 (질문하기·약속 잡기·문제 해결) ──
+4|여보세요, 저는 민수예요. 이번 주말에 시간 있어요?|A lô, mình là Min-su đây. Cuối tuần này bạn có rảnh không?|a lô=여보세요; rảnh=한가하다|롤플레이는 상황→인사→목적→세부 질문 3~4개
+4|토요일 오후 두 시에 카페에서 만나는 건 어때요?|Hai giờ chiều thứ bảy mình gặp nhau ở quán cà phê nhé, được không?|nhé=~요(제안); được không=괜찮아요|
+4|혹시 그날 어려우면 다른 시간도 괜찮아요.|Nếu hôm đó bạn khó sắp xếp thì thời gian khác cũng được.|sắp xếp=시간을 내다|
+4|그 전시회는 몇 시부터 입장할 수 있나요?|Triển lãm đó mở cửa cho vào từ mấy giờ vậy ạ?|triển lãm=전시회; mở cửa=개장하다|정보 묻기 롤플레이: 시간·가격·위치·예약
+4|입장료는 얼마이고 예약이 필요한가요?|Giá vé là bao nhiêu và có cần đặt trước không ạ?|giá vé=입장료; đặt trước=예약하다|
+4|그곳까지 지하철로 어떻게 가면 되나요?|Từ đây đi tàu điện ngầm đến đó như thế nào ạ?|như thế nào=어떻게|
+4|죄송하지만, 예약한 방의 에어컨이 작동하지 않아요.|Xin lỗi, nhưng điều hòa trong phòng tôi đặt không hoạt động.|điều hòa=에어컨; hoạt động=작동하다|문제 해결 롤플레이: 사과→문제→요청→대안
+4|다른 방으로 바꿔 주시거나 수리해 주실 수 있나요?|Anh/chị có thể đổi cho tôi phòng khác hoặc sửa giúp được không ạ?|đổi=바꾸다; sửa=고치다|
+4|그러면 방을 옮기는 데 얼마나 걸릴까요?|Vậy chuyển phòng sẽ mất khoảng bao lâu ạ?|chuyển phòng=방을 옮기다; mất=걸리다|
+5|그래도 해결이 안 되면 환불도 가능한지 알고 싶어요.|Nếu vẫn không giải quyết được, tôi muốn biết có thể hoàn tiền không.|hoàn tiền=환불하다|대안까지 제시하면 IH~AL
+4|예약을 한 시간 뒤로 미룰 수 있을까요?|Tôi có thể dời lịch hẹn sang một tiếng sau được không ạ?|dời=미루다; lịch hẹn=약속|
+4|제가 주문한 물건이 아직 도착하지 않았어요.|Đơn hàng tôi đặt vẫn chưa đến.|đơn hàng=주문; chưa=아직 ~ 않은|돌발 상황: 주문·분실·지연
+4|배송 상태를 확인해 주실 수 있나요?|Anh/chị có thể kiểm tra giúp tôi tình trạng giao hàng được không ạ?|kiểm tra=확인하다; tình trạng=상태|
+4|지갑을 잃어버렸는데 어디에 신고해야 하나요?|Tôi bị mất ví, tôi nên báo ở đâu ạ?|mất ví=지갑을 잃어버리다; báo=신고하다|
+@greet
+# ── 연결어·담화 표지 (IM → IH로 올라가는 핵심) ──
+3|먼저 설명하고, 그다음에 이유를 말씀드릴게요.|Đầu tiên tôi sẽ giải thích, sau đó tôi sẽ nói lý do.|đầu tiên=먼저; sau đó=그다음에|순서 표지: đầu tiên → tiếp theo → cuối cùng
+3|예를 들어 저는 주말마다 등산을 가요.|Ví dụ, mỗi cuối tuần tôi đi leo núi.|ví dụ=예를 들어; leo núi=등산하다|
+3|그래서 요즘 더 자주 가요.|Vì vậy dạo này tôi đi thường xuyên hơn.|vì vậy=그래서|인과 표지
+3|그리고 가족과 함께 갈 때도 많아요.|Ngoài ra, tôi cũng thường đi cùng gia đình.|ngoài ra=그 밖에|추가 표지
+3|하지만 비가 오면 가지 못해요.|Tuy nhiên, nếu trời mưa thì tôi không đi được.|tuy nhiên=하지만|대조 표지
+4|무엇보다도 가족과 함께하는 시간이 가장 소중해요.|Quan trọng hơn cả là thời gian bên gia đình quý giá nhất.|quan trọng hơn cả=무엇보다|
+4|요약하자면 이번 경험이 저에게 큰 도움이 되었어요.|Tóm lại, trải nghiệm này đã giúp ích cho tôi rất nhiều.|tóm lại=요약하면|마무리 표지: Tóm lại / Nói chung
+4|사실 처음에는 걱정했는데 막상 해 보니 어렵지 않았어요.|Thực ra lúc đầu tôi lo lắm, nhưng khi làm thử thì không khó.|thực ra=사실; lúc đầu=처음에|
+4|그 때문에 저는 지금도 매주 연습하고 있어요.|Vì thế bây giờ tôi vẫn luyện tập mỗi tuần.|vì thế=그 때문에|
+5|이 점에서 베트남 문화가 한국과 많이 다르다고 느꼈어요.|Ở điểm này, tôi cảm thấy văn hóa Việt Nam khác Hàn Quốc rất nhiều.|ở điểm này=이 점에서; văn hóa=문화|
+5|비록 힘들었지만 그 덕분에 많이 배웠어요.|Tuy vất vả nhưng nhờ đó tôi học được rất nhiều.|vất vả=힘든; nhờ đó=그 덕분에|
+# ── 시간 표지 (시제 일관성 — 베트남어는 어형 변화 대신 표지어로) ──
+3|저는 어제 친구와 영화를 봤어요.|Hôm qua tôi đã xem phim với bạn.|hôm qua=어제; đã=과거|과거: đã / hôm qua / năm ngoái / hồi đó
+3|지금 저는 회사에서 일하고 있어요.|Bây giờ tôi đang làm việc ở công ty.|đang=~하는 중|진행: đang
+3|내일은 친구를 만나러 갈 거예요.|Ngày mai tôi sẽ đi gặp bạn.|sẽ=미래; ngày mai=내일|미래: sẽ / ngày mai / tuần sau
+4|저는 이미 숙제를 다 끝냈어요.|Tôi đã làm xong bài tập rồi.|làm xong=끝내다; rồi=이미|완료: đã ... rồi / xong
+4|아직 점심을 먹지 않았어요.|Tôi vẫn chưa ăn trưa.|chưa=아직 ~ 않다; ăn trưa=점심을 먹다|
+4|그때 저는 대학교 일 학년이었어요.|Hồi đó tôi là sinh viên năm thứ nhất.|hồi đó=그때; sinh viên năm thứ nhất=대학교 1학년|
+4|그 후로 저는 매일 아침 운동하는 습관이 생겼어요.|Từ đó, tôi có thói quen tập thể dục mỗi sáng.|từ đó=그때부터; thói quen=습관|
+# ── 말이 막힐 때 구제 표현 (OPIc는 침묵보다 우회·재진술이 점수에 유리) ──
+3|음... 잠깐만요, 생각해 볼게요.|Ừm... để tôi nghĩ một chút.|ừm=음; để tôi=제가 ~할게요|필러: 침묵 대신 자연스러운 군말
+3|제 생각에는 이렇게 생각해요.|Theo tôi thì tôi nghĩ như thế này.|theo tôi=제 생각에는|
+4|질문을 잘 못 알아들었어요. 다시 한번 말씀해 주시겠어요?|Tôi chưa nghe rõ câu hỏi. Anh/chị có thể nói lại một lần nữa được không ạ?|nghe rõ=잘 듣다; nói lại=다시 말하다|실제 시험의 질문 다시 듣기 규정은 응시 안내에서 확인
+5|그 부분은 정확히 기억나지 않지만, 대략 이런 느낌이었어요.|Phần đó tôi không nhớ chính xác, nhưng đại khái là như thế này.|chính xác=정확히; đại khái=대략|
+5|단어가 생각나지 않는데, 쉽게 말하면 그런 거예요.|Tôi không nhớ từ đó, nói đơn giản thì nó là như vậy.|nói đơn giản=쉽게 말하면|우회 설명(circumlocution)이 곧 IH 신호
+5|다시 말하면 이런 뜻이에요.|Nói cách khác, ý tôi là như thế này.|nói cách khác=다시 말하면|
+5|제가 말하려는 요점은 이거예요.|Điều tôi muốn nói là điều này.|điều=것·사항|
+5|이야기가 조금 샜는데, 다시 질문으로 돌아갈게요.|Tôi nói hơi lan man, xin quay lại với câu hỏi.|lan man=딴 길로 새다; quay lại=돌아가다|
+# ── 마무리 (답변 끝맺기) ──
+3|이상으로 제 답변을 마치겠습니다.|Câu trả lời của tôi đến đây là hết.|câu trả lời=답변; hết=끝|
+4|이것이 제가 이 주제에 대해 말씀드리고 싶은 전부예요.|Đó là tất cả những gì tôi muốn nói về chủ đề này.|tất cả=전부|

@@ -1,0 +1,73 @@
+# 토익 확장 — Part 1~7 유형별 표현 (직접 작성. 기출·교재 문장 복제 없음. 메모는 파트별 포인트)
+@work
+# ── Part 1: 사진 묘사 (현재진행·수동 상태 표현) ──
+3|한 여성이 노트북으로 타이핑을 하고 있어요.|A woman is typing on a laptop.|type=타이핑하다|Part 1: 사람 동작은 현재진행형(is -ing)
+3|몇 사람이 회의 테이블에 둘러앉아 있어요.|Some people are seated around a conference table.|be seated=앉아 있다|상태 묘사: be seated / be standing
+3|상자들이 벽에 기대어 쌓여 있어요.|Some boxes are stacked against the wall.|stack=쌓다; against=~에 기대어|사물은 수동 상태(are stacked)
+3|남자가 선반에서 서류철을 꺼내고 있어요.|A man is taking a binder off a shelf.|binder=서류철; shelf=선반|
+3|화분이 창가에 놓여 있어요.|Some potted plants are placed by the window.|potted plant=화분|
+3|직원들이 계산대 앞에 줄을 서 있어요.|Customers are lining up at the register.|line up=줄을 서다; register=계산대|
+3|한 근로자가 사다리 위에서 전구를 교체하고 있어요.|A worker is replacing a light bulb on a ladder.|ladder=사다리; replace=교체하다|
+4|도로 한쪽에 차량들이 나란히 주차되어 있어요.|Vehicles are parked side by side along the road.|side by side=나란히|
+4|발표자가 청중을 향해 화면을 가리키고 있어요.|The presenter is pointing at a screen in front of the audience.|point at=~을 가리키다|오답 함정: 사진에 없는 사물·동작 언급
+# ── Part 2: 질문-응답 (의문사·우회 응답) ──
+3|Q. 이 보고서는 누가 검토하나요? / A. 박 팀장님이 하실 거예요.|Who is going to review this report? — Ms. Park will, I think.|review=검토하다|Who 질문 → 사람 이름·직책으로 응답
+3|Q. 회의는 언제 시작하죠? / A. 10분 뒤에요.|When does the meeting start? — In ten minutes.|in ten minutes=10분 뒤에|When → in/at/by + 시간
+3|Q. 새 프린터는 어디에 설치됐나요? / A. 3층 복사실에요.|Where was the new printer installed? — In the copy room on the third floor.|install=설치하다|Where → 장소
+4|Q. 일정을 다시 잡을 수 있을까요? / A. 제 비서에게 확인해 볼게요.|Can we reschedule the appointment? — Let me check with my assistant.|reschedule=일정을 다시 잡다|Can we ~? → 확인 후 답하는 우회 응답
+4|Q. 왜 발송이 지연됐나요? / A. 재고가 부족했거든요.|Why was the shipment delayed? — We were short on stock.|shipment=발송; be short on=~이 부족하다|Why → Because / 이유 문장
+4|Q. 출장비는 승인됐나요? / A. 아직 답을 못 받았어요.|Has the travel expense been approved? — I haven't heard back yet.|expense=비용; hear back=답을 받다|
+4|Q. 이 계약서에 서명하셨어요? / A. 법무팀 검토가 끝난 다음에요.|Did you sign this contract? — Not until the legal team finishes reviewing it.|legal team=법무팀|Yes/No 대신 우회 응답이 정답인 경우가 많음
+4|Q. 복사기 고장 난 거 아세요? / A. 수리 기사가 오늘 오후에 오기로 했어요.|Do you know the copier is out of order? — A technician is scheduled to come this afternoon.|out of order=고장 난; be scheduled to=~할 예정이다|
+4|Q. 신제품 출시를 연기하는 게 어때요? / A. 그건 마케팅팀과 상의해 봐야 해요.|Why don't we postpone the product launch? — We should discuss that with the marketing team.|postpone=연기하다; launch=출시|Why don't we ~? = 제안
+# ── Part 3·4: 대화·안내방송 (공지 표현) ──
+3|고객 여러분께 알려 드립니다. 매장은 오후 9시에 문을 닫습니다.|Attention, shoppers. The store will close at 9 p.m.|attention=주목해 주세요|Part 4 쇼핑 안내: 시간·위치·할인 정보
+3|전화 주셔서 감사합니다. 통화량이 많아 연결이 지연되고 있습니다.|Thank you for calling. We are experiencing a high volume of calls.|volume=양|ARS 안내 방송 전형 문장
+4|보안상의 이유로 모든 방문객은 출입증을 착용해야 합니다.|For security reasons, all visitors must wear an ID badge.|badge=출입증|
+4|이번 주 금요일에 건물 전체 점검이 있을 예정입니다.|A building-wide inspection will take place this Friday.|inspection=점검|공지: 일정 + 영향
+4|셔틀은 15분마다 공항 터미널로 출발합니다.|The shuttle departs for the airport terminal every fifteen minutes.|depart=출발하다|
+4|오늘 발표에서는 3분기 매출 실적을 검토하겠습니다.|In today's presentation, I'll go over our third-quarter sales results.|go over=검토하다|Part 4 발표 도입
+4|다음 달부터 새 재택근무 규정이 시행됩니다.|A new remote work policy will take effect next month.|take effect=시행되다|
+4|질문이 있으시면 발표가 끝난 뒤에 해 주세요.|Please hold your questions until the end of the presentation.|hold=보류하다|
+4|회의실을 예약하려면 내선 번호 205번으로 연락하세요.|To reserve a meeting room, please call extension 205.|extension=내선 번호|
+4|죄송합니다만 해당 상품은 현재 품절입니다.|I'm afraid that item is currently out of stock.|out of stock=품절|
+4|저희는 이번 분기 안에 지점 두 곳을 더 열 계획입니다.|We plan to open two more branches within this quarter.|branch=지점|
+5|이번 조치는 운영비를 줄이는 것을 목표로 합니다.|This measure is aimed at reducing operating costs.|be aimed at=~을 목표로 하다|
+# ── Part 3 의도 파악·화자의 말 (우회 표현) ──
+5|그건 제 담당이 아니에요. 인사팀에 문의해 보세요.|That's not really my department. You might want to ask Human Resources.|department=부서|의도: 책임 회피·안내
+5|그럴 시간이 있을지 모르겠어요.|I'm not sure we'll have the time.|not sure=확신이 없다|의도: 완곡한 거절
+5|한번 살펴볼게요. 확인되는 대로 알려 드릴게요.|I'll look into it and let you know as soon as I find out.|look into=조사하다|의도: 후속 조치 약속
+5|벌써 예산을 초과한 것 같아요.|I think we've already gone over budget.|go over budget=예산을 초과하다|
+# ── Part 5·6: 문법·어휘 (품사·시제·전치사) ──
+4|직원들은 금요일까지 경비 보고서를 제출해야 합니다.|Employees must submit their expense reports by Friday.|submit=제출하다; by=~까지(기한)|by(기한) vs until(지속)
+4|회의는 공사 때문에 연기되었습니다.|The meeting has been postponed due to construction.|due to=~ 때문에|due to + 명사 / because + 절
+4|그 제품은 가격이 합리적이고 품질도 우수합니다.|The product is reasonably priced and of excellent quality.|reasonably=합리적으로|부사 vs 형용사 자리 구분
+4|새 시스템은 기존 것보다 훨씬 효율적이에요.|The new system is considerably more efficient than the old one.|considerably=상당히|비교급 강조: considerably/significantly/far
+4|지원자는 두 곳 이상의 추천서를 제출해야 합니다.|Applicants are required to submit at least two letters of recommendation.|applicant=지원자; recommendation=추천|
+4|우리 회사는 고객 만족을 최우선으로 합니다.|Our company places top priority on customer satisfaction.|priority=우선순위|
+4|그녀는 올해 말에 부서장으로 승진할 예정이에요.|She is expected to be promoted to department head at the end of this year.|be promoted=승진하다|
+5|업무를 마치고 나가는 사람은 누구든 불을 꺼 주세요.|Whoever leaves last should turn off the lights.|whoever=~하는 사람은 누구든|복합관계대명사
+5|참석 여부를 알려 주시면 좌석을 확정하겠습니다.|Once you confirm your attendance, we will finalize the seating.|attendance=참석|접속사 once
+5|신청서는 작성 후 인사팀에 직접 제출하셔야 합니다.|Applications, once completed, must be submitted to Human Resources in person.|in person=직접|분사구문 삽입
+5|비용 절감 노력에도 불구하고 수익은 감소했습니다.|Despite efforts to cut costs, profits declined.|despite=~에도 불구하고|despite + 명사 / although + 절
+5|상품이 도착하는 대로 환불 절차를 시작하겠습니다.|We will initiate the refund process as soon as the item arrives.|initiate=시작하다|시간 부사절: 현재가 미래 대신
+5|그 계약은 양측이 서명하는 즉시 유효해집니다.|The agreement becomes effective immediately upon signature by both parties.|effective=유효한; upon=~ 즉시|
+# ── Part 6·7: 이메일·공지·광고 (정형 표현) ──
+4|지원이 승인되었음을 알려 드리게 되어 기쁩니다.|We are pleased to inform you that your application has been approved.|application=지원서|이메일 첫 문장 정형
+4|첨부된 파일을 확인해 주시기 바랍니다.|Please find the attached file for your reference.|attached=첨부된|
+4|추가 문의사항이 있으시면 언제든 연락 주세요.|Please do not hesitate to contact us if you have further questions.|hesitate=망설이다|
+4|귀하의 주문은 3~5영업일 내에 배송될 예정입니다.|Your order is expected to be delivered within three to five business days.|business day=영업일|
+4|저희 지점은 보수 공사로 다음 주 월요일까지 휴업합니다.|Our branch will be closed for renovations until next Monday.|renovation=보수 공사|
+4|이번 행사는 선착순 100명까지만 등록할 수 있습니다.|Registration for this event is limited to the first 100 participants.|registration=등록; limited to=~로 한정된|
+5|회원 가입 시 첫 구매에 한해 10퍼센트 할인을 받으실 수 있습니다.|New members are eligible for a ten percent discount on their first purchase.|be eligible for=~의 자격이 있다|Part 7 광고: eligible / valid / complimentary
+5|이 쿠폰은 다른 할인과 중복 사용할 수 없습니다.|This coupon cannot be combined with any other offer.|combine=결합하다|
+5|무료 주차는 영수증을 지참하신 고객께만 제공됩니다.|Complimentary parking is available only to customers who present a receipt.|complimentary=무료의|
+5|제안서를 검토한 결과, 몇 가지 수정이 필요하다고 판단했습니다.|After reviewing the proposal, we concluded that several revisions are necessary.|revision=수정|
+5|공석에 지원해 주셔서 감사합니다. 면접 일정은 추후 안내드리겠습니다.|Thank you for applying for the vacancy. We will notify you of the interview schedule later.|vacancy=공석; notify A of B=A에게 B를 알리다|
+5|해당 직무에는 최소 3년의 관련 경력이 요구됩니다.|A minimum of three years of relevant experience is required for the position.|relevant=관련 있는|
+5|배송 지연의 책임은 당사에 있으며 전액 환불해 드리겠습니다.|We take full responsibility for the delay and will issue a full refund.|issue a refund=환불하다|
+5|당사는 지속 가능한 포장재로 전환할 계획입니다.|We intend to switch to sustainable packaging materials.|switch to=~로 전환하다|
+5|연간 보고서는 회사 웹사이트에서 열람하실 수 있습니다.|The annual report is available for viewing on the company's website.|annual=연간의|
+5|이 직원 교육은 신입 사원에게 의무입니다.|This training session is mandatory for all new hires.|mandatory=의무적인|
+5|매출 증가는 주로 온라인 판매 호조에 기인합니다.|The increase in revenue is largely attributable to strong online sales.|attributable to=~에 기인하는|
+5|그 회사는 경쟁사와의 합병을 논의 중이라고 알려졌습니다.|The company is reported to be in talks about a merger with a competitor.|merger=합병|
