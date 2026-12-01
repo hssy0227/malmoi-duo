@@ -244,9 +244,10 @@ textarea{width:100%;min-height:110px;border-radius:10px;border:1px solid var(--l
 .pop{position:fixed;z-index:45;top:calc(env(safe-area-inset-top) + 62px);right:max(8px,env(safe-area-inset-right));width:min(780px,calc(100vw - 16px));max-height:calc(100dvh - env(safe-area-inset-top) - 62px - 76px - env(safe-area-inset-bottom));overflow:auto;overscroll-behavior:contain;background:var(--sf);border:1px solid var(--ln);border-radius:14px;padding:12px 14px 14px;box-shadow:0 18px 40px -12px rgba(0,0,0,.55)}
 .pop[hidden]{display:none}
 .pop .hd{display:flex;align-items:center;gap:8px;margin-bottom:6px}
-.pop .hd b{font-size:16px}
+.pop .hd b{font-size:16px;white-space:nowrap;flex:none}
 .pop .hd .ib{margin-left:auto;width:36px;height:36px}
 .pop p{margin:0 0 8px;font-size:13.5px}
+.rel{background:var(--amb);border-radius:10px;padding:8px 11px;margin:0 0 12px;font-size:12.5px;line-height:1.45}.rel .rh{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:3px}.rel .rh b{color:var(--am);font-size:14px}.rel .rh .mut{font-size:11.5px}.rel ul{margin:0;padding-left:16px}.rel li{margin:1px 0}
 .hg{display:grid;grid-template-columns:3.6em minmax(0,1fr);gap:7px 10px;font-size:13.5px;line-height:1.45}
 .hg dt{font-weight:700;color:var(--am);white-space:nowrap}
 .hg dd{margin:0;color:var(--ink)}
@@ -415,6 +416,7 @@ textarea{width:100%;min-height:110px;border-radius:10px;border:1px solid var(--l
 <div id="toast"></div>
 <div class="pop" id="help" role="dialog" aria-label="사용법" hidden>
   <div class="hd"><b>사용법</b><span class="mut sm">맨 위에서 언어 선택 → 홈의 학습 시작</span><button class="ib" data-act="help" aria-label="닫기"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
+  <!--__REL__-->
   <dl class="hg">
     <dt>Home</dt><dd>오늘 할 카드 수와 진도. 상황 칸을 누르면 <span class="nw">그 상황만</span> 학습. <span class="mut">왼쪽 위 로고·뒤로가기로도 이동</span></dd>
     <dt>카드</dt><dd>한국어를 보고 소리 내 말한 뒤 탭 → 정답·발음 확인 → <kbd>다시</kbd><kbd>어려움</kbd><kbd>알맞음</kbd><kbd>쉬움</kbd> 중 선택. <span class="mut">버튼 아래 숫자가 다음 복습 시점</span>. 이미 아는 건 <kbd>알아요</kbd>, 필요 없는 건 <kbd>스킵</kbd> — 카드에서 빠져요</dd>
@@ -437,7 +439,7 @@ textarea{width:100%;min-height:110px;border-radius:10px;border:1px solid var(--l
 <script>
 {
 const DATA = /*__DATA__*/null;
-const VER = "__VER__";
+const VER = "__VER__", APPV = "__APPV__";
 const LANGS = {vi:{name:"베트남어",native:"Tiếng Việt",bcp:"vi-VN"},en:{name:"영어",native:"English",bcp:"en-US"}};
 const CAT = Object.fromEntries(DATA.cats);
 const CATKEYS = DATA.cats.map(c=>c[0]);
@@ -1043,7 +1045,7 @@ function vPrefs(){
   <h3>앱 정보</h3><div class="box sm">
     <div>베트남어 문장 ${SENT.vi.length} · 단어 ${WORD.vi.length} / 영어 문장 ${SENT.en.length} · 표현 ${WORD.en.length}</div>
     <div class="mut">레벨 ${LEVELS.map(([l,c])=>`Lv${l}=${c}`).join(" · ")} (CEFR)</div>
-    <div class="mut">버전 ${VER} · 베트남어는 북부(하노이) 표준, 메모에 남부 차이 표기</div>
+    <div class="mut">버전 v${APPV} (빌드 ${VER}) · 베트남어는 북부(하노이) 표준, 메모에 남부 차이 표기</div>
     <div class="mut" style="margin-top:6px">홈 화면에 설치 — iPhone: Safari 공유 버튼 → 홈 화면에 추가 / Android: Chrome 메뉴 → 앱 설치</div></div>${isAdm()?`<div class="row" style="justify-content:center;margin-top:18px"><button class="btn sm" data-act="go" data-v="admin">admin</button></div>`:adNeedOtp()?`<div class="row" style="justify-content:center;margin-top:18px"><button class="btn sm" data-act="adotp">관리자 인증 (이메일 코드)</button></div>`:""}`;
 }
 function exportJSON(){return JSON.stringify({app:"dumal",v:1,at:new Date().toISOString(),data:S})}
@@ -1119,7 +1121,7 @@ let evT=0,evF=0,EV_OFF=false,EV_ERR=0,evHidden=0,evView="";
 const evSave=()=>{clearTimeout(evT);evT=setTimeout(()=>{try{localStorage.setItem(EVK,JSON.stringify(EVQ))}catch(e){}},300)};
 function ev(kind,lang,id,v){
   if(kind==="card"||kind==="quiz"||kind==="speak"||kind==="game"){const u=S.use=S.use||{k:{},h:{},w:{},since:""},n=new Date();u.k=u.k||{};u.h=u.h||{};u.w=u.w||{};u.k[kind]=(u.k[kind]||0)+1;u.h[n.getHours()]=(u.h[n.getHours()]||0)+1;u.w[n.getDay()]=(u.w[n.getDay()]||0)+1;if(!u.since)u.since=today();save()}
-  EVQ.push({at:new Date().toISOString(),lang:lang||null,kind,item_id:id||null,v:v||null,ver:VER});
+  EVQ.push({at:new Date().toISOString(),lang:lang||null,kind,item_id:id||null,v:v||null,ver:"v"+APPV});
   if(EVQ.length>EVMAX)EVQ=EVQ.slice(-EVMAX);evSave();
   if(AUTH&&SB_ON&&!EV_OFF){clearTimeout(evF);evF=setTimeout(()=>{if(!SYNC.busy)evFlush()},15000)}}
 async function evFlush(){

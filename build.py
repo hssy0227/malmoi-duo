@@ -155,14 +155,22 @@ def main():
     dist = ROOT / "dist"
     dist.mkdir(exist_ok=True)
     html = (ROOT / "src" / "app.html").read_text(encoding="utf-8")
-    ver = hid(blob + html)
-    html = html.replace("/*__DATA__*/null", blob).replace("__VER__", ver)
+    rel = json.loads((ROOT / "release.json").read_text(encoding="utf-8"))["releases"]
+    last = rel[0]
+    assert re.fullmatch(r"\d+\.\d{2}", last["v"]), "release.json: 버전은 1.20 형식"
+    assert 1 <= len(last["notes"]) <= 3, "release.json: notes는 1~3줄"
+    esc = lambda t: t.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+    relhtml = (f'<div class="rel"><div class="rh"><b>v{last["v"]}</b><span class="mut">{last["date"]} 배포 · 주요 변경</span></div>'
+               '<ul>' + "".join(f"<li>{esc(n)}</li>" for n in last["notes"]) + '</ul></div>')
+    ver = hid(blob + html + relhtml)
+    html = (html.replace("/*__DATA__*/null", blob).replace("__VER__", ver)
+            .replace("__APPV__", last["v"]).replace("<!--__REL__-->", relhtml))
     (dist / "index.html").write_text(html, encoding="utf-8")
     sw = (ROOT / "src" / "sw.js").read_text(encoding="utf-8").replace("__VER__", ver)
     (dist / "sw.js").write_text(sw, encoding="utf-8")
     shutil.copy(ROOT / "src" / "manifest.json", dist / "manifest.json")
     shutil.copytree(ROOT / "src" / "icons", dist / "icons", dirs_exist_ok=True)
-    print("built", ver, f"{len(html)/1024:.0f} KB")
+    print("built", "v" + last["v"], ver, f"{len(html)/1024:.0f} KB")
 
 
 if __name__ == "__main__":
