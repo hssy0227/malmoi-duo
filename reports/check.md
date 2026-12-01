@@ -6,13 +6,13 @@
 
 | 항목 | 베트남어 | 영어 |
 |---|---:|---:|
-| 문장 | 4,755 | 7,135 |
-| 풀이 단어(고유) | 4,759 | 6,389 |
+| 문장 | 4,755 | 7,413 |
+| 풀이 단어(고유) | 4,759 | 6,563 |
 | Lv1 · CEFR A1 (기초) | 153 | 196 |
 | Lv2 · CEFR A2 (초급) | 330 | 383 |
 | Lv3 · CEFR B1 (중급) | 1,497 | 1,393 |
-| Lv4 · CEFR B2 (중상급) | 2,252 | 3,070 |
-| Lv5 · CEFR C1 (고급) | 523 | 2,093 |
+| Lv4 · CEFR B2 (중상급) | 2,252 | 3,109 |
+| Lv5 · CEFR C1 (고급) | 523 | 2,332 |
 
 ## 2. 중복
 
@@ -23,7 +23,7 @@
 
 **[en] 정규화 후 같은 문장: 0건** — 없음
 
-[en] 같은 한국어 뜻에 원어가 여러 개: 22건 (카드에서 정답이 모호할 수 있음)
+[en] 같은 한국어 뜻에 원어가 여러 개: 23건 (카드에서 정답이 모호할 수 있음)
 - 말씀 많이 들었어요. → `I've heard a lot about you.` / `I've heard so much about you.`
 - 계산서 주세요. → `Can I get the check, please?` / `Could we get the check, please?`
 - 방을 바꿀 수 있을까요? → `Is it possible to change rooms?` / `Would it be possible to switch rooms?`
@@ -38,6 +38,7 @@
 - 최악의 시나리오도 대비해야 해요. → `We need to plan for the worst-case scenario.` / `We should prepare for the worst-case scenario as well.`
 - 이해관계자들의 동의부터 받아야 해요. → `We need to get buy-in from stakeholders first.` / `We need to get buy-in from the stakeholders first.`
 - 현지 음식을 꼭 먹어 보고 싶어요. → `I really want to try the local cuisine.` / `I really want to try the local food.`
+- 최소 주문 수량은 500개입니다. → `The minimum order quantity is five hundred units.` / `The minimum order quantity is 500 units.`
 - 그 둘은 별개의 문제예요. → `Those are two separate issues.` / `They are two different matters.`
 - 금값이 사상 최고치를 다시 경신했다. → `Gold prices hit another record high.` / `Gold hit another record high.`
 - 오늘 정말 즐거웠어요. → `I had a great time today.` / `I had a really great time today.`
@@ -53,7 +54,7 @@
 
 **[vi] 문장 목록에 있는 단어 수준 항목: 0건** · 직접 등록한 단어·숙어 86개
 
-**[en] 문장 목록에 있는 단어 수준 항목: 0건** · 직접 등록한 단어·숙어 2734개
+**[en] 문장 목록에 있는 단어 수준 항목: 0건** · 직접 등록한 단어·숙어 2838개
 
 ## 3. 풀이·표기
 
@@ -138,29 +139,29 @@
 | 취미·문화 | 274 | 158 |  |
 | 영화·책 | 294 | 107 |  |
 | 의견·경험 | 170 | 290 |  |
-| 배움·시험 | 145 | 1794 |  |
+| 배움·시험 | 145 | 1978 |  |
 | 업무·경영 | 623 | 1215 |  |
-| 경제·금융·에너지 | 289 | 573 |  |
+| 경제·금융·에너지 | 289 | 667 |  |
 | 사회·정치·외교 | 257 | 802 |  |
 | IT·AI | 216 | 332 |  |
 | 명언·속담 | 95 | 144 |  |
 
 ## 5. 기준 어휘 목록 대비 누락
 
-**NGSL 1.01 (일반 영어 핵심 2,801): 포함 89.7% · 누락 288개**
+**NGSL 1.01 (일반 영어 핵심 2,801): 포함 90.0% · 누락 279개**
 - 순위 501~1000: 4개 — television, male, possibility, yeah
-- 순위 1001~2000: 56개 — aware, administration, sex, inform, appeal, slightly, presence, apparently, possibly, tape, murder, anybody, basically, mainly, tear, proper, afford, abuse, principal, session, association, sexual, musical, native, specifically, fat, surely, bore, latter, properly, ill, via, legislation, county, reward, meanwhile, permanent, urge, producer, accompany, liberal, disk, aircraft, maximum, motion, breast, accommodation, brown, occupy, journalist, advertisement, aside, secondly, prospect, plot, primarily
-- 순위 2001~2801: 228개 — prize, typically, assistance, respectively, variation, tooth, representation, undertake, wire, gay, publication, unknown, inch, owe, contemporary, assure, numerous, virtually, coverage, isolate, wet, secondary, recruit, persuade, inspire, perceive, sink, stare, anymore, justify, underlie, incorporate, obligation, sir, pub, perception, naturally, constantly, boundary, withdraw, steel, designer, album, loose, tank, brilliant, adviser, stem, reverse, mode, awful, pose, nowadays, alcohol, van, web, log, independence, pink, strip, impress, vice, radical, similarly, subsequent, infection, dirty, resort, bloody, bend, alarm, newly, parallel, sponsor, boot, button, mate, occasionally, bath, tap …
+- 순위 1001~2000: 54개 — aware, administration, sex, appeal, slightly, presence, apparently, possibly, tape, murder, anybody, basically, mainly, tear, proper, afford, abuse, principal, session, association, sexual, musical, native, specifically, fat, surely, bore, latter, properly, ill, via, legislation, county, reward, permanent, urge, producer, accompany, liberal, disk, aircraft, maximum, motion, breast, accommodation, brown, occupy, journalist, advertisement, aside, secondly, prospect, plot, primarily
+- 순위 2001~2801: 221개 — typically, assistance, respectively, variation, tooth, representation, undertake, wire, gay, publication, unknown, inch, owe, contemporary, assure, numerous, virtually, isolate, wet, secondary, recruit, inspire, sink, stare, anymore, justify, underlie, incorporate, obligation, sir, pub, perception, naturally, constantly, boundary, withdraw, steel, designer, album, loose, tank, brilliant, adviser, stem, reverse, mode, awful, pose, nowadays, alcohol, van, web, log, independence, pink, strip, impress, vice, radical, similarly, subsequent, infection, dirty, resort, bloody, bend, alarm, newly, parallel, sponsor, boot, button, occasionally, bath, tap, lip, involvement, pleasant, tube, spin …
 
-**TSL 1.1 (토익): 포함 61.8% · 누락 481개**
-- 순위 1~500: 106개 — mister, e-book, logical, résumé, caller, preview, oval, occupation, cellphone, merchandise, dentist, tactic, replacement, underline, airplane, café, comprehension, mini, closet, unreal, distractor, provider, inspection, recipient, indoor, dial, container, skim, briefcase, inquire, advisor, announcer, contractor, weekday, waitress, cleaner, commonly, trainer, midnight, automobile, incomplete, carrier, dental, patron, salad, salesperson, omit, spite, sculpture, ice cream, illogical, textbook, cabin, conductor, inspector, taker, sightsee, soup, lane, poster, housekeeper, knowledgeable, organizer, booklet, packet, auto, flyer, interrupt, showroom, administrator, ferry, instruct, overview, accomplishment, accustom, desktop, jog, leisure, nap, reinforce …
-- 순위 501~1000: 237개 — considerably, informal, microscope, newsstand, rack, remodel, tunnel, unlimited, auditorium, icy, irregular, login, mineral, motorcycle, planner, programmer, recruiter, remainder, accessory, dislike, downstairs, pedestrian, sleeve, suburb, takeover, unsure, verbal, absent, businessman, colorful, costume, inappropriate, layout, lunchtime, pharmaceutical, plausible, specialty, unspecified, caution, diner, informative, institute, kit, mentor, nominate, opt, parade, physician, postage, recreational, rehearse, removal, satisfactory, accordingly, balcony, culinary, generic, jazz, massage, maximize, mild, ongoing, periodically, plug, referral, runner, sock, surf, timetable, vase, aboard, advancement, advertiser, alternatively, attorney, authorization, campus, candy, concierge, consistently …
-- 순위 1001~1259: 138개 — microwave, misidentify, pastry, poorly, prestigious, purser, reassure, reunion, revolutionize, seafood, signify, slot, superb, violin, ward, worthwhile, advisable, archive, artistic, athletic, attire, butter, comb, comfortably, cookbook, cushion, extinguisher, integral, interactive, interfere, lightweight, needy, overpay, pamphlet, partial, penalize, prescribe, prominent, relocation, residence, retrieve, rider, salespeople, someday, spectator, stereo, storeroom, subsidize, suspicious, terrific, underground, unpaid, volleyball, wheelchair, wool, wrinkle, anyhow, appetizer, arc, audition, backpack, biography, bound, broom, cheeseburger, chilly, circus, continental, diagnostic, donut, doorman, electronically, euro, getaway, hardworking, impatient, indirect, irrelevant, jeans, journalism …
+**TSL 1.1 (토익): 포함 62.7% · 누락 470개**
+- 순위 1~500: 101개 — mister, e-book, logical, résumé, caller, preview, oval, occupation, cellphone, merchandise, dentist, tactic, replacement, underline, airplane, café, comprehension, mini, closet, unreal, distractor, provider, recipient, indoor, dial, skim, briefcase, advisor, announcer, contractor, weekday, waitress, cleaner, commonly, trainer, midnight, automobile, incomplete, dental, patron, salad, salesperson, omit, spite, sculpture, ice cream, illogical, textbook, cabin, conductor, inspector, taker, sightsee, soup, lane, poster, housekeeper, knowledgeable, organizer, booklet, packet, auto, flyer, interrupt, showroom, administrator, ferry, instruct, overview, accomplishment, desktop, jog, leisure, nap, reinforce, sender, promotional, seeker, unattended, afterward …
+- 순위 501~1000: 232개 — considerably, informal, microscope, newsstand, rack, remodel, tunnel, unlimited, auditorium, icy, irregular, login, mineral, motorcycle, planner, programmer, recruiter, remainder, accessory, dislike, downstairs, pedestrian, sleeve, suburb, takeover, unsure, verbal, absent, businessman, colorful, costume, inappropriate, layout, lunchtime, pharmaceutical, plausible, specialty, unspecified, caution, diner, informative, institute, kit, mentor, nominate, opt, parade, physician, postage, recreational, rehearse, removal, satisfactory, accordingly, balcony, culinary, generic, jazz, massage, maximize, mild, ongoing, periodically, plug, referral, runner, sock, surf, timetable, vase, aboard, advancement, advertiser, alternatively, attorney, authorization, campus, candy, concierge, consistently …
+- 순위 1001~1259: 137개 — microwave, misidentify, pastry, poorly, prestigious, purser, reassure, reunion, revolutionize, seafood, signify, slot, superb, violin, ward, worthwhile, advisable, archive, artistic, athletic, attire, butter, comb, comfortably, cookbook, cushion, extinguisher, integral, interactive, interfere, lightweight, needy, overpay, pamphlet, penalize, prescribe, prominent, relocation, residence, retrieve, rider, salespeople, someday, spectator, stereo, storeroom, subsidize, suspicious, terrific, underground, unpaid, volleyball, wheelchair, wool, wrinkle, anyhow, appetizer, arc, audition, backpack, biography, bound, broom, cheeseburger, chilly, circus, continental, diagnostic, donut, doorman, electronically, euro, getaway, hardworking, impatient, indirect, irrelevant, jeans, journalism, letterhead …
 
-**BSL 1.01 (비즈니스): 포함 58.9% · 누락 721개**
-- 순위 1~500: 136개 — mister, sponsorship, e-book, anti, euro, payable, calculation, receivable, sub, annuity, maximize, beta, par, provider, trader, monopoly, stockmarket, ex, issuer, patent, debit, takeover, coefficient, offset, merchandise, bound, taxpayer, liable, scandal, carrier, payoff, contractor, marketer, rebel, statute, acceptance, matrix, replacement, telecom, referendum, indirect, sophisticate, businessman, commonly, superior, taxation, multinational, plaintiff, withdrawal, taxable, pledge, modest, convertible, thereby, ledger, linear, ministry, multiply, presidency, rational, violation, spreadsheet, predecessor, sole, chancellor, notably, likelihood, orient, insider, railway, minus, constitutional, privatization, tactic, missile, remedy, accordance, parliamentary, vertical, reinforce …
-- 순위 501~1000: 209개 — willingness, broadly, prominent, simulation, senator, standardize, opt, sensible, occupation, privately, pharmaceutical, repurchase, nonetheless, overview, treasury, intermediary, reproduce, militant, qualitative, oblige, robust, brokerage, inspector, incremental, subsidize, mathematical, underwrite, agriculture, multiplier, flee, threshold, legitimate, behavioral, documentation, poorly, unemployed, span, bail, incumbent, spokesman, contingency, recipient, subtract, surrender, judicial, administrator, logical, rebuild, litigation, generic, layout, unchanged, queue, bidder, respective, textbook, redemption, meaningful, interface, inevitably, withhold, sterling, thrive, commander, toll, incorporation, termination, invasion, bondholder, computation, advisory, modification, customize, spectrum, tuple, magnitude, gallon, considerably, intervene, repertoire …
-- 순위 1001~1754: 376개 — rocket, debenture, collar, outperform, irrelevant, promotional, petition, attributable, carmaker, discretionary, reconciliation, mutually, subprime, speculative, policeman, resemble, amortize, mill, subjective, mainland, retreat, importantly, backward, overwhelm, unprecedented, declaration, rebate, covariance, jointly, removal, bomber, occurrence, spur, packet, omit, prospectus, placement, desktop, telecommunication, infect, socialist, browser, cyclical, likewise, cartel, triumph, processor, arguably, ordinate, inflationary, salesperson, tort, positively, unlimited, inflate, mineral, liberalization, buyout, separation, internationally, retrieve, individually, dip, inclusion, copper, justification, outright, stance, wheat, enlargement, lesser, republic, artificial, trait, maximization, afterward, spouse, continually, interference, proportional …
+**BSL 1.01 (비즈니스): 포함 59.8% · 누락 705개**
+- 순위 1~500: 129개 — mister, sponsorship, e-book, anti, euro, calculation, receivable, sub, annuity, maximize, beta, par, provider, trader, monopoly, stockmarket, ex, issuer, patent, debit, takeover, coefficient, offset, merchandise, bound, taxpayer, scandal, payoff, contractor, marketer, rebel, statute, acceptance, matrix, replacement, telecom, referendum, indirect, sophisticate, businessman, commonly, superior, taxation, multinational, plaintiff, withdrawal, taxable, pledge, modest, convertible, thereby, ledger, linear, ministry, multiply, presidency, rational, violation, spreadsheet, predecessor, sole, chancellor, notably, likelihood, orient, insider, railway, constitutional, privatization, tactic, missile, remedy, accordance, parliamentary, vertical, reinforce, purchaser, node, consultancy, utilize …
+- 순위 501~1000: 207개 — willingness, broadly, prominent, simulation, senator, standardize, opt, sensible, occupation, privately, pharmaceutical, repurchase, nonetheless, overview, treasury, intermediary, reproduce, militant, qualitative, oblige, robust, brokerage, inspector, incremental, subsidize, mathematical, underwrite, agriculture, multiplier, flee, threshold, legitimate, behavioral, documentation, poorly, unemployed, span, bail, incumbent, spokesman, contingency, recipient, subtract, surrender, judicial, administrator, logical, rebuild, litigation, generic, layout, unchanged, queue, bidder, respective, textbook, redemption, meaningful, interface, inevitably, withhold, sterling, thrive, commander, toll, incorporation, termination, invasion, bondholder, computation, advisory, modification, customize, spectrum, tuple, magnitude, gallon, considerably, intervene, repertoire …
+- 순위 1001~1754: 369개 — rocket, debenture, collar, outperform, irrelevant, promotional, petition, attributable, carmaker, discretionary, reconciliation, mutually, subprime, speculative, policeman, resemble, amortize, mill, subjective, mainland, retreat, importantly, backward, overwhelm, unprecedented, rebate, covariance, jointly, removal, bomber, occurrence, spur, packet, omit, prospectus, placement, desktop, telecommunication, infect, socialist, browser, cyclical, cartel, triumph, processor, arguably, ordinate, inflationary, salesperson, tort, positively, unlimited, inflate, mineral, liberalization, buyout, separation, internationally, retrieve, individually, dip, inclusion, copper, justification, outright, stance, wheat, enlargement, lesser, artificial, trait, maximization, afterward, spouse, continually, interference, proportional, petty, rejection, mitigate …
 
 **베트남어 자막 빈도 상위 3,000 음절: 포함 60.4% · 누락 1,187개**
 - 순위 1~500: 20개 — giết, ngươi, chúa, thằng, i, ko, oh, bắn, t, c, n, quái, yeah, ng, khốn, gã, a, the, m, ư

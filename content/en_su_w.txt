@@ -1,0 +1,53 @@
+# 영어 단어 — 수능·고등 독해에서 자주 만나는 중상급 어휘 (직접 정리한 단어·뜻. 형식: 레벨|뜻|단어||품사)
+@study
+w4|불가피한 · 피할 수 없는|inevitable||형용사
+w4|꺼리는 · 마지못해 하는|reluctant||형용사
+w4|취약한 · 상처받기 쉬운|vulnerable||형용사
+w5|상호 보완적인|complementary||형용사
+w4|널리 퍼지다 · 우세하다|prevail||동사
+w4|타당성 · 유효성|validity||명사
+w4|간과하다 · 못 보고 넘기다|overlook||동사
+w4|사소한 · 하찮은|trivial||형용사
+w4|촉진하다 · 승진시키다|promote||동사
+w4|지속 가능한|sustainable||형용사
+w5|역설 · 모순된 사실|paradox||명사
+w5|가설 · 추측|hypothesis||명사
+w5|암시하다 · 함축하다|imply||동사
+w5|반박하다 · 논박하다|refute||동사
+w5|입증하다 · 확증하다|substantiate||동사
+w5|광범위한 · 널리 퍼진|pervasive||형용사
+w5|미묘한 · 섬세한|subtle||형용사
+w5|일시적인 · 덧없는|transient||형용사
+w5|영구적인 · 지속적인|permanent||형용사
+w5|동시에 일어나는 · 동시의|simultaneous||형용사
+w5|상당히 · 꽤|substantially||부사
+w5|엄격히 · 엄밀히|strictly||부사
+w5|끊임없이 · 계속해서|constantly||부사
+w5|몇몇의 · 여러 가지의|numerous||형용사
+w5|필수의 · 없어서는 안 되는|indispensable||형용사
+w5|혁신 · 쇄신|innovation||명사
+w5|규범 · 표준|norm||명사
+w5|동기 · 이유|motive||명사
+w5|영향 · 파급 효과|implication||명사
+w5|이점 · 유리한 점|advantage||명사
+w5|이론적 근거 · 원리|rationale||명사
+w5|개념 · 관념|notion||명사
+w5|전제 · 가정|premise||명사
+w5|분량 · 수량 · 양|magnitude||명사
+w5|회의적인 · 의심 많은|skeptical||형용사
+w5|낙관적인|optimistic||형용사
+w5|비관적인|pessimistic||형용사
+w5|주관적인|subjective||형용사
+w5|객관적인|objective||형용사
+w5|논란이 많은 · 논쟁의 여지가 있는|controversial||형용사
+w5|고유한 · 내재된|inherent||형용사
+w5|무시할 수 없는 · 상당한|substantial||형용사
+w5|추정하다 · 추측하다|presume||동사
+w5|지속하다 · 유지하다|sustain||동사
+w5|강화하다 · 보강하다|reinforce||동사
+w5|약화시키다 · 훼손하다|undermine||동사
+w5|해석하다 · 통역하다|interpret||동사
+w5|조정하다 · 조절하다|regulate||동사
+w5|수정하다 · 개정하다|revise||동사
+w5|반영하다 · 숙고하다|reflect||동사
+w5|전환 · 이행|transition||명사

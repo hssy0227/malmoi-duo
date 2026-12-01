@@ -1,0 +1,55 @@
+# 영어 단어 — 무역영어 핵심 용어 (직접 정리. 형식: 레벨|뜻|단어||품사)
+@econ
+w4|청약 · 오퍼|offer||명사
+w5|견적 · 시세|quotation||명사
+w5|반대 청약|counteroffer||명사
+w5|신용장 (L/C)|letter of credit||명사
+w5|취소 불능의|irrevocable||형용사
+w5|일람불 · 서류 제시 즉시|at sight||부사구
+w5|기한부 (신용장·어음)|usance||명사
+w5|개설은행 · 발행은행|issuing bank||명사
+w5|매입은행|negotiating bank||명사
+w5|추심 · 수금|collection||명사
+w5|송금 · 송금액|remittance||명사
+w5|전신환 송금 (T/T)|telegraphic transfer||명사
+w5|외상 거래 (O/A)|open account||명사
+w5|선하증권 (B/L)|bill of lading||명사
+w5|무고장의 · 깨끗한|clean||형용사
+w5|항공 운송장 (AWB)|air waybill||명사
+w5|상업송장|commercial invoice||명사
+w5|포장명세서|packing list||명사
+w5|원산지 증명서 (C/O)|certificate of origin||명사
+w5|수하인 · 화물 인수인|consignee||명사
+w5|송하인 · 화주|shipper||명사
+w5|운송인 · 운반업체|carrier||명사
+w5|선적 · 선적물|shipment||명사
+w5|환적|transshipment||명사
+w5|분할 선적|partial shipment||명사
+w5|본선 · 선내에|on board||부사구
+w5|하역하다 · 짐을 내리다|unload||동사
+w5|지체료 (하역 지연료)|demurrage||명사
+w5|통관 · 정산|clearance||명사
+w5|관세|tariff||명사
+w5|보세의 · 보세 창고에 보관된|bonded||형용사
+w5|수입 허가 · 면허|license||명사
+w5|적하보험|cargo insurance||명사
+w5|담보 범위 · 보상 범위|coverage||명사
+w5|불가항력|force majeure||명사
+w5|중재|arbitration||명사
+w5|준거법|governing law||명사
+w5|손해배상금|damages||명사
+w5|계약을 해제하다 · 종료하다|terminate||동사
+w5|최소 주문 수량 (MOQ)|minimum order quantity||명사
+w5|납기 · 인도 기일|delivery date||명사
+w5|특혜의 · 우대의|preferential||형용사
+w5|무역 수지|trade balance||명사
+w5|무역 적자|trade deficit||명사
+w5|무역 흑자|trade surplus||명사
+w5|수입하다|import||동사
+w5|수입업자|importer||명사
+w5|무역 장벽|trade barrier||명사
+w5|할당량 · 쿼터|quota||명사
+w5|반덤핑 관세|anti-dumping duty||명사
+w5|환율|exchange rate||명사
+w5|환위험 · 환 리스크|exchange risk||명사
+w5|선물환 계약|forward contract||명사
